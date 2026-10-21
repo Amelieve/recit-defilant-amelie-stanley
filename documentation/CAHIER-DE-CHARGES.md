@@ -27,8 +27,7 @@ Notre récit raconte la conception complète du film Obsession de Curry Barker, 
 | 4 | | Tournage | Vieille caméra avec "strip" qui se déroule | CSS en défilement | 4 calques | |
 | 5 | | Promotion du film | Texte dans le fond qui s'empire (comme leur publicité) | CSS en défielement | Plusieurs calques | |
 | 6 | | Accueil du public | Public qui regarde un film | Scroll Trigger | 2 calques | |
-| 7 | | | | | | |
-| 8 | | | | | | |
+
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
 
