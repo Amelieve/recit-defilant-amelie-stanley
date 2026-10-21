@@ -44,7 +44,7 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Média animable 2 : [format] | Stanley | Préparation et intégration |
 | Composant Vue : Barre de progression | Amélie | |
 | *Fetch* externe et dataviz | Amélie | |
-| Chargement des chapitres (JSON) | [Prénom] | |
+| Chargement des chapitres (JSON) | Stanley | |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
 
 ## 5. Le modèle de données
@@ -90,7 +90,7 @@ Médias animables choisis :
 
 - **GSAP + ScrollTrigger** : [...]
 - **Vue.js (CDN)** : [...]
-- **Hébergement** : [...]
+- **Hébergement** : Github
 - **Autres** (Anime.js, Chart.js, etc., s'il y a lieu) : [...]
 
 ## 9. Le calendrier de l'équipe (jusqu'au prototype du 13 nov.)
