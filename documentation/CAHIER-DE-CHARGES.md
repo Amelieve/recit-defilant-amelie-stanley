@@ -21,7 +21,7 @@ Notre récit raconte la conception complète du film Obsession de Curry Barker, 
 
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
-| 1 | [Ex. La forêt s'éveille] |Introduction du film : Date de sortie, créateur, etc. | Le titre apparaît avec l'animation d'un "Wishing Willow" qui craque | Scène bloqué | Image vectoriel, 4 calques | [Prénom] |
+| 1 | [Ex. La forêt s'éveille] |Introduction du film : Date de sortie, créateur, etc. | Le titre apparaît avec l'animation d'un "One wish Willow" qui craque | Scène bloqué | Image vectoriel, 4 calques | [Prénom] |
 | 2 | |D'ou vient l'idée du film | Télé qui s'allume | Scroll Trigger | Image vectoriel + Internet, 2 calques | |
 | 3 | | Production ( Maquillage, casting, etc. ) | Scène de Nikki dans le coin | IntersectionObserver | 1 calque | |
 | 4 | | Tournage | Vieille caméra avec "strip" qui se déroule | CSS en défilement | 4 calques | |
