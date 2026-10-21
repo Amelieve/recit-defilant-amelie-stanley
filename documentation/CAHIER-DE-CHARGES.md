@@ -38,14 +38,14 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Média animable 1 : [format] | [Prénom] | Préparation et intégration |
-| Média animable 2 : [format] | [Prénom] | Préparation et intégration |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | [Prénom] | |
-| *Fetch* externe et dataviz | [Prénom] | |
+| Chapitres 2, 5 et 6 | Stanley | Contenu, intégration, animations |
+| Chapitres 1, 3 et 4 | Amélie | Contenu, intégration, animations |
+| Média animable 1 : [format] | Amélie | Préparation et intégration |
+| Média animable 2 : [format] | Stanley | Préparation et intégration |
+| Composant Vue : Barre de progression | Amélie | |
+| *Fetch* externe et dataviz | Amélie | |
 | Chargement des chapitres (JSON) | [Prénom] | |
-| Structure commune (HTML, CSS de base, mise en page) | [Ensemble ou Prénom] | |
+| Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
 
 ## 5. Le modèle de données
 
@@ -68,7 +68,7 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
-- **Chapitre** : [numéro]
+- **Chapitre** : 6
 - **Genre de données souhaitées** : [ex. la température heure par heure dans une ville]
 - **Ce qu'elles racontent dans le récit** : [1 ou 2 phrases]
 - **Pistes d'API, si vous en avez trouvé** : [facultatif]
