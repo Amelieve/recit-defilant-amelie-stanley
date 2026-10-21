@@ -1,8 +1,11 @@
 # Cahier de charges : [Titre du récit]
 
 **Équipe** : Amélie Veilleux, Stanley Olivier Vital
+
 **Thème** : Conception du film Obsession
-**Brainstorm FigJam** : [lien]
+
+**Brainstorm FigJam** :(https://www.figma.com/board/bOYznR2eTK2fwSUVa2fyE9/Untitled?node-id=0-1&t=05kNhzqu46mebsUT-1)
+
 **Storyboard Figma** : [lien]
 
 ## 1. Le concept
