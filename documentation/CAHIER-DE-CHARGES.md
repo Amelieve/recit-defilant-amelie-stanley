@@ -29,7 +29,7 @@ Notre récit raconte la conception complète du film Obsession de Curry Barker, 
 | 3 |  | Production ( Maquillage, casting, etc. ) | Scène de Nikki dans le coin | IntersectionObserver | 1 calque | Amélie |
 | 4 |  | Tournage | Vieille caméra avec "strip" qui se déroule | CSS en défilement | 4 calques | Amélie |
 | 5 | 724-876-9554 | Promotion du film | Texte dans le fond qui s'empire (comme leur publicité) | CSS en défielement | Plusieurs calques | Stanley |
-| 6 | 93% | Accueil du public | Public qui regarde un film | Scroll Trigger | 2 calques | Stanley |
+| 6 | 93% | Accueil du public | Public qui regarde un film | Scroll Trigger | Plusieurs calques | Stanley |
 
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
