@@ -103,10 +103,10 @@ Ce que chacun aura fait d'ici le cours du mer. 28 oct. : 2 ou 3 lignes par perso
 - Trouver informations de production et tournage
 - Commencer les textes avec les informations trouvés
 
-**[Prénom]**
+**Stanley**
 
-- [...]
-- [...]
+- Finir un média (chapitre 5) et commencer les autres
+- Commencer le texte (chapitre 2) 
 
 
 ## 10. Les risques et le plan B
