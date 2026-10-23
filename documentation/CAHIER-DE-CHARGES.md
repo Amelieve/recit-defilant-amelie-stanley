@@ -42,8 +42,8 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Chapitres 1, 3 et 4 | Amélie | Contenu, intégration, animations |
 | Média animable 1 : Image en calques | Amélie | Préparation et intégration |
 | Média animable 2 : Image en calques | Stanley | Préparation et intégration |
-| Composant Vue : Barre de progression | Amélie | |
-| *Fetch* externe et dataviz | Amélie | |
+| Composant Vue : Barre de progression | Amélie | Création de la barre |
+| *Fetch* externe et dataviz | Amélie |  |
 | Chargement des chapitres (JSON) | Stanley | |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
 
@@ -86,7 +86,6 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 }
 ```
 
-[Ajoutez ou retirez des propriétés selon vos besoins, et expliquez en 1 ou 2 phrases vos choix.]
 
 ## 6. La dataviz
 
@@ -136,6 +135,6 @@ Ce que chacun aura fait d'ici le cours du mer. 28 oct. : 2 ou 3 lignes par perso
 
 
 ## 10. Les risques et le plan B
-Si nous finissons par vouloir parler de trop de matière, nous allons couper des sections, exemple : couper la section de la promotion pour avoir deux chapitres pour l'accueil du public.
+1. Si nous finissons par vouloir parler de trop de matière, nous allons couper des sections, exemple : couper la section de la promotion pour avoir deux chapitres pour l'accueil du public.
+2. Si cela prends trop de temps à faire nos propres médias, nous allons en faire avec l'IA.
 
-[2 ou 3 risques, et ce que vous couperez ou simplifierez si le temps manque. Ex. « Si la spritesheet prend trop de temps, on réduit à 8 images. »]
