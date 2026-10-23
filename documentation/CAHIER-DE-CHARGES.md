@@ -4,9 +4,9 @@
 
 **Thème** : Conception du film Obsession
 
-**Brainstorm FigJam** :(https://www.figma.com/board/bOYznR2eTK2fwSUVa2fyE9/Untitled?node-id=0-1&t=05kNhzqu46mebsUT-1)
+**Brainstorm FigJam** :https://www.figma.com/board/bOYznR2eTK2fwSUVa2fyE9/Untitled?node-id=0-1&t=05kNhzqu46mebsUT-1
 
-**Storyboard Figma** : [lien]
+**Storyboard Figma** : https://www.figma.com/design/RVcSQFUwYQxmGXvxJDKonw/download?node-id=2-279&t=asdnlZmrOWi7pBAw-1
 
 ## 1. Le concept
 
@@ -40,8 +40,8 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 |---|---|---|
 | Chapitres 2, 5 et 6 | Stanley | Contenu, intégration, animations |
 | Chapitres 1, 3 et 4 | Amélie | Contenu, intégration, animations |
-| Média animable 1 : [format] | Amélie | Préparation et intégration |
-| Média animable 2 : [format] | Stanley | Préparation et intégration |
+| Média animable 1 : Image en calques | Amélie | Préparation et intégration |
+| Média animable 2 : Image en calques | Stanley | Préparation et intégration |
 | Composant Vue : Barre de progression | Amélie | |
 | *Fetch* externe et dataviz | Amélie | |
 | Chargement des chapitres (JSON) | Stanley | |
@@ -53,12 +53,36 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 ```json
 {
-  "id": 1,
-  "titre": "La forêt s'éveille",
-  "texte": "...",
-  "medias": [
-    { "type": "image", "src": "assets/images/foret-fond.webp", "alt": "..." }
-  ]
+  "id": "description",
+  "numero": 4,
+  "titre": "Obsession",
+  "type": "sequence",
+  "plans": [
+    {
+      "id": "voiture",
+      "texte": "...",
+      "media": {
+        "type": "calques",
+        "calques": [
+          { "src": "assets/images/ciel-fond.webp", "vitesse": "lente" },
+          { "src": "assets/images/vagues.webp", "vitesse": "rapide" }
+        ],
+        "alt": ""
+      },
+      "animation": { "technique": "css", "declencheur": "defilement" }
+    },
+    {
+      "id": "Maison",
+      "texte": "...",
+      "media": {
+        "type": "svg",
+        "src": "assets/images/maison.svg",
+        "alt": "Maison de fond"
+      },
+      "animation": { "technique": "gsap", "declencheur": "epingle" }
+    }
+  ],
+  "responsable": "Prénom"
 }
 ```
 
@@ -68,21 +92,23 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
-- **Chapitre** : 6
-- **Genre de données souhaitées** : [ex. la température heure par heure dans une ville]
-- **Ce qu'elles racontent dans le récit** : [1 ou 2 phrases]
-- **Pistes d'API, si vous en avez trouvé** : [facultatif]
-
+- **Chapitre** : 3
+- **Genre de données souhaitées** : Instagram des deux acteurs principaux
+- **Ce qu'elles racontent dans le récit** : Nous permet de voir qui sont les acteurs et de voir le progrès de leur popularité. 
+- **Pistes d'API, si vous en avez trouvé** : 
 ## 7. L'inventaire des médias
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
-| | | | | |
+| Illustration "One wish willow" | 1 | Figma | Vectoriel (SVG) | Amélie |
+| Illustration de Nikki | 3 | IA | Photo (PNG) | Amélie |
+| Illustration caméra rétro | 4 | Figma | Vectoriel (SVG) | Amélie |
+| Illustration photos | 4 | Figma | Vectoriel (SVG) | Amélie |
 
 Médias animables choisis :
 
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
+- Amélie : Image en calques, pour le chapitre 1
+- [Prénom] : Image en calques, pour le chapitre 2
 
 ## 8. Les choix technologiques
 
@@ -110,5 +136,6 @@ Ce que chacun aura fait d'ici le cours du mer. 28 oct. : 2 ou 3 lignes par perso
 
 
 ## 10. Les risques et le plan B
+Si nous finissons par vouloir parler de trop de matière, nous allons couper des sections, exemple : couper la section de la promotion pour avoir deux chapitres pour l'accueil du public.
 
 [2 ou 3 risques, et ce que vous couperez ou simplifierez si le temps manque. Ex. « Si la spritesheet prend trop de temps, on réduit à 8 images. »]
