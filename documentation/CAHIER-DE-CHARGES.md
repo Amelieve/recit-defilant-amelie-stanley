@@ -1,4 +1,4 @@
-# Cahier de charges : [Titre du récit]
+# Cahier de charges : Obsession
 
 **Équipe** : Amélie Veilleux, Stanley Olivier Vital
 
@@ -15,8 +15,10 @@ Notre récit raconte la conception complète du film Obsession de Curry Barker, 
 **En une phrase** : La conception complète du film Obsession pour mieux comprendre toute la folie sur ce film.
 
 ## 2. Le storyboard
+ https://www.figma.com/design/RVcSQFUwYQxmGXvxJDKonw/download?node-id=2-279&t=asdnlZmrOWi7pBAw-1
+ 
+ Le récit raconte la conception complète du film Obsession, nous commençons par dire les bases du film (date de sortie, producteur, etc.). Ensuite, nous allons raconter d'où l'idée du film vient pour suivre avec la production et le tournage. Pour finir, il est important de parler de la promotion de ce film mais surtout la réception du public.
 
-[Le lien Figma, et 2 ou 3 phrases sur le déroulement général : comment le récit commence, où est le point culminant, comment il se termine.]
 
 ## 3. Les chapitres
 
@@ -26,8 +28,8 @@ Notre récit raconte la conception complète du film Obsession de Curry Barker, 
 |---|---|---|---|---|---|---|
 | 1 | Obsession |Introduction du film : Date de sortie, créateur, etc. | Le titre apparaît avec l'animation d'un "One wish Willow" qui craque | Scène bloqué | Image vectoriel, 4 calques | Amélie |
 | 2 | Treehouse of Horror II |D'ou vient l'idée du film | Télé qui s'allume | Scroll Trigger | Image vectoriel + Internet, 2 calques | Stanley |
-| 3 |  | Production ( Maquillage, casting, etc. ) | Scène de Nikki dans le coin | IntersectionObserver | 1 calque | Amélie |
-| 4 |  | Tournage | Vieille caméra avec "strip" qui se déroule | CSS en défilement | 4 calques | Amélie |
+| 3 | De zéro | Production ( Maquillage, casting, etc. ) | Scène de Nikki dans le coin | IntersectionObserver | 1 calque | Amélie |
+| 4 | Créativité | Tournage | Vieille caméra avec "strip" qui se déroule | CSS en défilement | 4 calques | Amélie |
 | 5 | 724-876-9554 | Promotion du film | Texte dans le fond qui s'empire (comme leur publicité) | CSS en défielement | Plusieurs calques | Stanley |
 | 6 | 93% | Accueil du public | Public qui regarde un film | Scroll Trigger | Plusieurs calques | Stanley |
 
@@ -43,9 +45,9 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Média animable 1 : Image en calques | Amélie | Préparation et intégration |
 | Média animable 2 : Image en calques | Stanley | Préparation et intégration |
 | Composant Vue : Barre de progression | Amélie | Création de la barre |
-| *Fetch* externe et dataviz | Amélie |  |
-| Chargement des chapitres (JSON) | Stanley | |
-| Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
+| *Fetch* externe et dataviz | Amélie | Intégration |
+| Chargement des chapitres (JSON) | Stanley | Création et intégration |
+| Structure commune (HTML, CSS de base, mise en page) | Ensemble | Création |
 
 ## 5. Le modèle de données
 
