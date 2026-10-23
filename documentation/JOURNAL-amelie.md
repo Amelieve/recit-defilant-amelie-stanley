@@ -6,3 +6,20 @@ https://thebearandhisscarf.com/
 https://mo.ibrahim.foundation/our-research/data-stories/covid-19-africa-challenging-road-recovery
 3. Dans "Firestorm", l'idée de la carte qui se modifie à chaque scroll en plusieurs calques est une très bonne idée. 
 https://www.theguardian.com/world/interactive/2013/may/26/firestorm-bushfire-dunalley-holmes-family
+
+## 5 questions - 23 octobre
+
+1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+J'ai fini le cahier de charge et commencer mes recherches pour les informations qui vont être dans mon projet.
+
+2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+J'ai eu de la difficulté avec le choix des titres de mes chapitres mais avec beaucoup de temps, j'ai réussi à trouver des bons titres.
+
+3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+Rien
+
+4. Quelle est ma prochaine étape concrète?
+Continuer la recherche d'informations.
+
+5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Rien
