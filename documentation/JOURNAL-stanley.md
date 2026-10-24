@@ -23,6 +23,9 @@
 
 3. Faire plusieurs calques avec une opacité pas totalement opaque et faire défiler les calques à des vitesses différentes.
 
+### Inspirations
+
+Je compte largement m'inspirer de la technique des calques qui bougent différement un par dessus l'autre dans mes animations pour donner cet effet de profondeur. Je vais aussi jouer avec l'opacité comme on le voyait avec les nuages.
 
 ## 5 questions - 23 octobre
 
