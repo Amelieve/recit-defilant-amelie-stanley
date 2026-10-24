@@ -16,7 +16,6 @@
 
 3. Comment faire pour donner une sensation que la scène est en 3 dimensions?
 
-4. 
 ### Technique
 1. Utiliser une animation avec de la transparence.
 
@@ -24,21 +23,25 @@
 
 3. Faire plusieurs calques avec une opacité pas totalement opaque et faire défiler les calques à des vitesses différentes.
 
-4. 
-## The Bear and His Scarf
 
-### Observations
+## 5 questions - 23 octobre
 
-### Questions
+1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
 
-### Technique
+J'ai terminé ma partie du storyboard et j'ai rempli ma section dans le cahier de charge.
 
-## Firestorm, The Guardian
+2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
 
-### Observations
+J’ai eu de la difficulté à trouver des idées pour illustrer les informations présentées dans le storyboard, mais en y réfléchissant suffisamment, j’ai fini par trouver de bonnes idées.
 
-### Questions
+3. Qu'est-ce que j'ai appris que je ne savais pas avant?
 
-### Technique
+Rien
 
-## Snow Fall
+4. Quelle est ma prochaine étape concrète?
+
+Commencer à créer ou à trouver les médias dont nous avons besoin.
+
+5. Si j'ai utilisé l'IA comme source pour un média : , et qu'est-ce que ça m'a appris?
+
+Je n’en ai pas encore utilisé.
