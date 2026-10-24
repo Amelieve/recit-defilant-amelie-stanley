@@ -43,3 +43,5 @@ Commencer à créer ou à trouver les médias dont nous avons besoin.
 
 5. Si j'ai utilisé l'IA comme source pour un média : , et qu'est-ce que ça m'a appris?
 Je n’en ai pas encore utilisé.
+
+**Brainstorm FigJam** :https://www.figma.com/board/bOYznR2eTK2fwSUVa2fyE9/Untitled?node-id=0-1&t=05kNhzqu46mebsUT-1
