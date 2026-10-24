@@ -27,21 +27,16 @@
 ## 5 questions - 23 octobre
 
 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
-
 J'ai terminé ma partie du storyboard et j'ai rempli ma section dans le cahier de charge.
 
 2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
-
 J’ai eu de la difficulté à trouver des idées pour illustrer les informations présentées dans le storyboard, mais en y réfléchissant suffisamment, j’ai fini par trouver de bonnes idées.
 
 3. Qu'est-ce que j'ai appris que je ne savais pas avant?
-
 Rien
 
 4. Quelle est ma prochaine étape concrète?
-
 Commencer à créer ou à trouver les médias dont nous avons besoin.
 
 5. Si j'ai utilisé l'IA comme source pour un média : , et qu'est-ce que ça m'a appris?
-
 Je n’en ai pas encore utilisé.
