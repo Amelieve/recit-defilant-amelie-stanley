@@ -102,9 +102,12 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
 | Illustration "One wish willow" | 1 | Figma | Vectoriel (SVG) | Amélie |
+| Illustration télévision rétro | 2 | Figma | Vectoriel (SVG) | Stanley |
 | Illustration de Nikki | 3 | IA | Photo (PNG) | Amélie |
 | Illustration caméra rétro | 4 | Figma | Vectoriel (SVG) | Amélie |
 | Illustration photos | 4 | Figma | Vectoriel (SVG) | Amélie |
+| Illustration des Écritures et dessins de Nikki | 5 | Figma | Vectoriel (SVG) | Stanley|
+| Illustration de la foule | 6 | Figma | Vectoriel (SVG) | Stanley|
 
 Médias animables choisis :
 
