@@ -6,7 +6,11 @@
     "responsable": "Amélie",
     "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
     "contenu": {
-      "calques": []
+      "calques": [
+        {"src": "assets/image/BANG.png" },
+        {"src": "assets/image/wish_01.png"},
+        {"src": "assets/image/wish_02.png"}
+      ]
     },
     "subtitle": "",
     "text2": "",
