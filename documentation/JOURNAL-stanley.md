@@ -44,4 +44,21 @@ Commencer à créer ou à trouver les médias dont nous avons besoin.
 5. Si j'ai utilisé l'IA comme source pour un média : , et qu'est-ce que ça m'a appris?
 Je n’en ai pas encore utilisé.
 
+## 5 questions - 6 novembre
+
+1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+J'ai fait la structure de base du HTML et du JSON. J'ai aussi fait mon animation test.
+
+2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+J'avais utilisé une partie des notes de cours comme base pour mon animation, mais ça utilisait le même nom de variable que celui d'Amélie, ce qui faisait que ça ne fonctionnait pas. J'ai surmonté cette difficulté en comparant nos deux codes et en cherchant pourquoi son animation fonctionnait et la mienne non.
+
+3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+J'ai appris que même si elles sont dans des fichiers différents, les timelines de GSAP ne peuvent pas avoir le même nom.
+
+4. Quelle est ma prochaine étape concrète?
+Terminer la création des médias, avancer mes animations et mettre le texte dans le JSON.
+
+5. Si j'ai utilisé l'IA comme source pour un média : pourquoi, et qu'est-ce que ça m'a appris?
+Je n'en ai pas encore utilisé.
+
 **Brainstorm FigJam** :https://www.figma.com/board/bOYznR2eTK2fwSUVa2fyE9/Untitled?node-id=0-1&t=05kNhzqu46mebsUT-1
