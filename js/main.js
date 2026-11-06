@@ -5,6 +5,14 @@ import * as ch02 from "./chapitres/ch-02.js";
 import * as ch03 from "./chapitres/ch-03.js";
 // ... un import par chapitre
 
+gsap.registerPlugin(ScrollTrigger);
+
+async function loadProjects() {
+    const response = await fetch('./js/main.js');
+    const projects = await response.json();
+    return projects;
+}
+
 const chapterModules = [ch01, ch02, ch03];
 
 // Une section par chapitre : le texte (commun à tous),

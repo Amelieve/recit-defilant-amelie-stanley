@@ -1,0 +1,22 @@
+.animation_amelie {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    min-height: 100vh;
+}
+
+.animation_amelie img {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.animation_amelie .wish01 {
+    left: 35%;
+}
+
+.animation_amelie .wish02 {
+    left: 65%;
+}
