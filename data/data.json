@@ -1,12 +1,89 @@
-{
-  "id": "la-foret",
-  "numero": 3,
-  "titre": "Dans la forêt",
-  "responsable": "Zoé",
-  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
-  "contenu": {
-    "sprite": "assets/images/chaperon-marche.webp",
-    "images": 8,
-    "alt": "Le Petit Chaperon rouge marche dans la forêt"
+[
+  {
+    "id": "obsession",
+    "numero": 1,
+    "titre": "Obsession",
+    "responsable": "Amélie",
+    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+    "contenu": {
+      "calques": [
+        {"src": "assets/image/BANG.png" },
+        {"src": "assets/image/wish_01.png"},
+        {"src": "assets/image/wish_02.png"}
+      ]
+    },
+    "subtitle": "",
+    "text2": "",
+    "image2": "",
+    "text3": ""
+  },
+  {
+    "id": "simpsons",
+    "numero": 2,
+    "titre": "Treehouse of Horror II",
+    "responsable": "Stanley",
+    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+    "contenu": {
+      "calques": []
+    },
+    "subtitle": "",
+    "text2": "",
+    "image2": "",
+    "text3": ""
+  },
+  {
+    "id": "production",
+    "numero": 3,
+    "titre": "De zéro",
+    "responsable": "Amélie",
+    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+    "contenu": {
+      "calques": []
+    },
+    "subtitle": "",
+    "text2": "",
+    "image2": "",
+    "text3": ""
+  },
+  {
+    "id": "tournage",
+    "numero": 4,
+    "titre": "Créativité",
+    "responsable": "Amélie",
+    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+    "contenu": {
+      "calques": []
+    },
+    "subtitle": "",
+    "text2": "",
+    "image2": "",
+    "text3": ""
+  },
+  {
+    "id": "promotion",
+    "numero": 5,
+    "titre": "724-876-9554",
+    "responsable": "Stanley",
+    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+    "contenu": {
+      "calques": []
+    },
+    "subtitle": "",
+    "text2": "",
+    "image2": "",
+    "text3": ""
+  },
+  {
+    "id": "accueil",
+    "numero": 6,
+    "titre": "93%",
+    "responsable": "Stanley",
+    "contenu": {
+      "calques": []
+    },
+    "subtitle": "",
+    "text2": "",
+    "image2": "",
+    "text3": ""
   }
-}
+]
