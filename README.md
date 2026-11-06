@@ -12,6 +12,7 @@
 
 | Média | Chapitre | Source | Auteur | Licence | Modifié? |
 |---|---|---|---|---|---|
-| `affiche.png` | 1 | [IMDB](https://www.imdb.com/fr/title/tt37287335/) | Nom auteur | Licence Unsplash | Non |
-| `nikki_maison.png` | 1 | [Rotten Tomatoes]([https://www.imdb.com/fr/title/tt37287335/](https://www.rottentomatoes.com/celebrity/curry_barker)) |  | : | Non |
-| `nikki_maison.png` | 1 | [IMDB](https://www.imdb.com/fr/title/tt37287335/) |  | : | Non |
+| `affiche.png` | 1 | [IMDB](https://www.imdb.com/fr/title/tt37287335/) | Indéfinie | Trouvé et publié par IMDB | Non |
+| `curry_photo.png` | 1 | [Rotten Tomatoes](https://www.rottentomatoes.com/celebrity/curry_barker) | Indéfinie | Trouvé et publié par Rotten Tomatoes | Non |
+| `nikki_maison.png` | 1 | [IMDB](https://www.imdb.com/fr/title/tt37287335/) | Indéfinie | Trouvé et publié par IMDB | Enlevé l'auto devant |
+| `moodboard.webp` | 2 | [TheSetSeT](https://thesetset.com/articles/obsession-costume-designer-blair-james-interview)) | Indéfinie | Trouvé et publié par The Set Set | Non |
