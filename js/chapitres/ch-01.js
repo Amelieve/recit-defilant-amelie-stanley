@@ -1,6 +1,12 @@
+gsap.registerPlugin(ScrollTrigger);
+
 const tl = gsap.timeline({
-  repeat: -1,
-  repeatDelay: 1,
+scrollTrigger: { 
+    trigger: ".animation_amelie",
+    start: "top top",
+    end: "+=200%",  
+    pin: true,
+  },
 });
 tl.fromTo(".wish01", {
   rotation: 20,
