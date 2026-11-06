@@ -79,7 +79,11 @@
     "titre": "93%",
     "responsable": "Stanley",
     "contenu": {
-      "calques": []
+      "calques": [
+        {"src": "assets/image/foule_loin.png"},
+        {"src": "assets/image/foule_centre.png"},
+        {"src": "assets/image/foule_proche.png"}
+      ]
     },
     "subtitle": "",
     "text2": "",
