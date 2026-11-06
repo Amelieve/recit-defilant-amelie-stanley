@@ -23,3 +23,20 @@ Continuer la recherche d'informations.
 
 5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Rien
+
+## 5 questions - 6 novembre
+
+1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+Création de l'arborescence, test d'animation et cherche pour mes médias
+
+2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Rien
+
+3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+Comment fonctionne GSAP
+
+4. Quelle est ma prochaine étape concrète?
+Avancer les pages
+
+5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Rien
