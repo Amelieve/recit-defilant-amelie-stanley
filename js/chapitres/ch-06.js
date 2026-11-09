@@ -1,12 +1,12 @@
 gsap.fromTo(".foule_loin", {
-    rotation: 3,
+    rotation: 2,
 }, {
-    rotation: -3,
+    rotation: -2,
     duration: 1,
     ease: "sine.inOut",
     repeat: -1,
     yoyo: true,
-    repeatDelay: 0.3,
+    repeatDelay: 0,
 })
 gsap.fromTo(".foule_centre", {
     rotation: -2,
@@ -16,7 +16,7 @@ gsap.fromTo(".foule_centre", {
     ease: "sine.inOut",
     repeat: -1,
     yoyo: true,
-    repeatDelay: 0.3,
+    repeatDelay: 0,
 }, "<")
 gsap.fromTo(".foule_proche", {
     rotation: 1,
@@ -26,12 +26,12 @@ gsap.fromTo(".foule_proche", {
     ease: "sine.inOut",
     repeat: -1,
     yoyo: true,
-    repeatDelay: 0.3,
+    repeatDelay: 0,
 }, "<")
 gsap.fromTo(".tete", {
     rotation: 3,
 }, {
-    rotation: -4,
+    rotation: -6,
     duration: 2,
     ease: "sine.inOut",
     repeat: -1,
