@@ -1,11 +1,11 @@
-.animation_stanley {
+.animation_cinema {
     position: relative;
     width: 100%;
     min-height: 95vh;
     overflow: hidden;
 }
 
-.animation_stanley img {
+.animation_cinema img {
     position: absolute;
     top: 0;
     left: 0;
