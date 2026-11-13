@@ -1,5 +1,6 @@
 .animation_cinema {
     position: relative;
+    display: flex;
     width: 100%;
     min-height: 95vh;
     overflow: hidden;
@@ -11,4 +12,13 @@
     left: 0;
     width: 100%;
     height: 100vh;
+}
+
+.description_accueil {
+    position: absolute;
+    margin-left: 25%;
+    width: 50vw;
+    justify-content: center;
+    align-self: center;
+    color: white;
 }
