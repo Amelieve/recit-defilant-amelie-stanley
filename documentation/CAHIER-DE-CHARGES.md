@@ -48,6 +48,7 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | *Fetch* externe et dataviz | Amélie | Intégration |
 | Chargement des chapitres (JSON) | Stanley | Création et intégration |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | Création |
+| Extension GSAP : ScrambleText : Décodage , chapitre 6 | Stanley | Effet de surprise pour révéler |
 
 ## 5. Le modèle de données
 

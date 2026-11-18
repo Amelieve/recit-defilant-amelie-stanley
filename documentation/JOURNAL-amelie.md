@@ -40,3 +40,20 @@ Avancer les pages
 
 5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Rien
+
+## 5 questions - 18 novembre
+
+1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+Html de mes chapitres avec le début des animation
+
+2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Trouvé des idées d'animation
+
+3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+Rien
+
+4. Quelle est ma prochaine étape concrète?
+Finir mes animations
+
+5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Création de médias
