@@ -58,6 +58,20 @@ J'ai appris que même si elles sont dans des fichiers différents, les timelines
 4. Quelle est ma prochaine étape concrète?
 Terminer la création des médias, avancer mes animations et mettre le texte dans le JSON.
 
+## 5 questions - 18 novembre
+
+1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+J'ai terminé de créer les médias et j'ai fait une animation très basique pour chacun des chapitres.
+
+2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Ma principale difficulté c'était réussir à utiliser le scroll trigger dans mon code pour déclencher mon animation, j'ai utilisé les notes de cours et j'ai demandé à Amélie pour mieux comprendre le fonctionnement de base du scroll trigger.
+
+3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+J'ai appris comment utiliser le pin et le scroll trigger.
+
+4. Quelle est ma prochaine étape concrète?
+Il faut que j'avance mes animations pour qu'elles soient dynamique et qu'elles collent plus a la vision que j'ai.
+
 5. Si j'ai utilisé l'IA comme source pour un média : pourquoi, et qu'est-ce que ça m'a appris?
 Je n'en ai pas encore utilisé.
 
