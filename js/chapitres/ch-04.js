@@ -8,8 +8,7 @@ gsap.fromTo(".tournage_hero_ferme", {
     scrollTrigger: {
         trigger: ".tournage_hero",
         start: "top top",
-        end: "+=35%",
-        pin: true,
+        end: "+=3%",
         scrub: 1,
     }
 });
