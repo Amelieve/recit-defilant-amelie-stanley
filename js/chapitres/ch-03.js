@@ -28,7 +28,7 @@ gsap.fromTo(".production_person:last-child div, .production_person:last-child im
 
 gsap.fromTo(".vetement_transition img", {
   x: 0,
-  xPercent: -100,
+  xPercent: -200,
   yPercent: -50,
   rotation: 0,
 }, {
