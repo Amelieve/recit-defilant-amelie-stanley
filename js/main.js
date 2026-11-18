@@ -3,6 +3,9 @@
 import * as ch01 from "./chapitres/ch-01.js";
 import * as ch02 from "./chapitres/ch-02.js";
 import * as ch03 from "./chapitres/ch-03.js";
+import * as ch04 from "./chapitres/ch-04.js";
+import * as ch05 from "./chapitres/ch-05.js";
+import * as ch06 from "./chapitres/ch-06.js";
 // ... un import par chapitre
 
 gsap.registerPlugin(ScrollTrigger);
@@ -13,7 +16,7 @@ async function loadProjects() {
     return projects;
 }
 
-const chapterModules = [ch01, ch02, ch03];
+const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 
 // Une section par chapitre : le texte (commun à tous),
 // puis le média, créé par le module du chapitre
