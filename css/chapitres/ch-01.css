@@ -1,9 +1,29 @@
+html,
+body {
+    margin: 0;
+    width: 100%;
+}
+
+#obsession {
+    background-color:#2B2B2B;
+    overflow: hidden;
+    color:white;
+}
+
+html,
+body {
+    margin: 0;
+    width: 100%;
+}
+
 .animation_amelie {
     display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
     min-height: 100vh;
+    background:
+        url("../../assets/image/ch_01/fond_magasin.png") center / cover no-repeat;
 }
 
 .animation_amelie img {
@@ -19,4 +39,122 @@
 
 .animation_amelie .wish02 {
     left: 65%;
+}
+
+.description {
+    width: 100vw;
+    min-height: 100vh;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+    padding: 8vh 8vw;
+    background:
+        url("../../assets/image/ch_01/nikki_maison.png") center / cover no-repeat;
+}
+
+.affiche {
+    width: 35%;
+    max-width: 500px;
+    height: auto;
+    object-fit: cover;
+    position: relative;
+    z-index: 2;
+}
+
+.textes {
+    flex: 1;
+    max-width: 850px;
+    position: relative;
+    z-index: 2;
+}
+
+.textes h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    margin: 0 0 20px;
+    line-height: 1;
+}
+
+.information {
+    font-size:18px;
+    font-weight: bold;
+    line-height: 1.6;
+    margin-bottom:30px;
+}
+
+.texte_description {
+    font-size:18px;
+    line-height:1.7;
+}
+
+.scene_film {
+    width: 100vw;
+    height: 100vh;
+    margin:0;
+    overflow: hidden;
+    position: relative;
+}
+
+.scene_film .scene_fond {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    z-index: 0;
+}
+
+
+
+.scene_film .scene_car {
+    position:absolute;
+    bottom:-30%;
+    right:-10%;
+    width:min(2100px, 100vw);
+    height:auto;
+    object-fit: contain;
+    z-index:1;
+}
+
+.description-car {
+    position: absolute;
+    bottom: -20%;
+    right: -5%;
+    width: min(1200px, 85vw);
+    height: auto;
+    z-index: 1;
+}
+
+
+.realisateur {
+    position:relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:50px;
+    margin:50px 2%;
+    padding:60px 5%;
+    min-height:100vh;
+     background:
+        url("../../assets/image/ch_01/curry_barker.png") center / cover;
+}
+
+.texte_realisateur {
+    width:80%;
+    max-width: 650px;
+    z-index: 1;
+}
+
+.texte_realisateur h2 {
+    font-size:clamp(70px, 5vw, 60px);
+    margin-bottom:25px;
+}
+
+.texte_realisateur p {
+    font-size:37px;
+    line-height:1.7;
 }

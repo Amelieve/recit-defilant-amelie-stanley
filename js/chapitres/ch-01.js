@@ -1,6 +1,12 @@
+gsap.registerPlugin(ScrollTrigger);
+
 const tl = gsap.timeline({
-  repeat: -1,
-  repeatDelay: 1,
+scrollTrigger: { 
+    trigger: ".animation_amelie",
+    start: "top top",
+    end: "+=200%",  
+    pin: true,
+  },
 });
 tl.fromTo(".wish01", {
   rotation: 20,
@@ -24,4 +30,30 @@ tl.fromTo(".wish01", {
   rotation: -20,
   duration: 0.7,
   ease: "linear",
+});
+
+gsap.from(".affiche", {
+  scrollTrigger:{
+    trigger:".description",
+    start:"top 75%",
+    toggleAction:"play none none reverse",
+  },
+  x:-100,
+  opacity:0,
+  duration:1,
+  ease:"power3.out",
+});
+
+gsap.fromTo(".description-car", {
+    xPercent: 120,
+}, {
+    xPercent: 0,
+    ease: "none",
+    scrollTrigger: {
+        trigger: ".description",
+        start: "top top",
+        end: "+=150%",
+        pin: true,
+        scrub: 1,
+    }
 });
