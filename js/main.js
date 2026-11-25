@@ -46,3 +46,16 @@ async function init() {
 }
 
 init();
+
+import { createProgressBar } from "./progression.js";
+ 
+const chaptersNodeList = document.querySelectorAll(".chapitre");
+ 
+const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
+  id: section.id,                                  // "la-foret"
+  titre: section.querySelector("h2").textContent,  // "La forêt"
+}));
+ 
+/* Pour la démo seulement : le composant, rangé dans une variable globale,
+  accessible dans la console (essayez nav.activeChapterIndex = 2). */
+window.progress = createProgressBar();

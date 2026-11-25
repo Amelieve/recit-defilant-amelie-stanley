@@ -1,0 +1,30 @@
+<<<<<<< Updated upstream
+=======
+html {
+    margin: 0;
+}
+
+[v-cloak] { display: none; }
+
+.progression {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: var(--accent);
+  transform-origin: left;
+  z-index: 10;
+}
+
+.chapitres-nav {
+  position: fixed;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.chapitres-nav a.actif {
+  font-weight: 700;
+  color: var(--accent);
+}
+>>>>>>> Stashed changes
