@@ -1,4 +1,4 @@
-gsap.registerPlugin(ScrollTrigger);
+
 
 gsap.fromTo(".production_person:first-child div, .production_person:first-child img", {
   x: 220,
