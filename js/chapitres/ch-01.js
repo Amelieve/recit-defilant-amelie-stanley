@@ -1,8 +1,22 @@
-gsap.registerPlugin(ScrollTrigger);
+export function createMedia(chapter) {
+  // Un point de départ : un <p> par paragraphe de chapter.texte.
+  // Texte et images en alternance? Voir plus haut, dans les données.
+  const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
 
-console.log("chapitre 1");
+  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
+  return `
+    ${paragraphs}
+    <div class="foret"></div>
+  `;
+}
 
-const tllll = gsap.timeline({
+// Appelée par main.js, une fois tout le HTML dans la page.
+// section : l'élément <section> de ce chapitre.
+export function animate(section, chapter) {
+  // Vos animations ici : IntersectionObserver, GSAP...
+  // Cherchez vos éléments DANS la section :
+  // section.querySelector(".foret")
+  const tllll = gsap.timeline({
   scrollTrigger: {
     trigger: ".animation_amelie",
     start: "top top",
@@ -73,6 +87,11 @@ gsap.fromTo(
     },
   },
 );
+}
+
+console.log("chapitre 1");
+
+
 
 // js/chapitres/ch-05.js
 //const MOVIE_URL = "https://imdb.iamidiotareyoutoo.com/justwatch?q=Obsession&L=en_IN";

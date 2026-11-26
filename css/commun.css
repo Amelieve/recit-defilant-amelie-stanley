@@ -8,7 +8,7 @@ html {
   position: fixed;
   inset: 0 0 auto 0;
   width: 100%;
-  height: 4px;
+  height: 10px;
   background: var(--accent, #c73535);
   transform: scaleX(0);
   transform-origin: left;

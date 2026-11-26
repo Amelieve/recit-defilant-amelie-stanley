@@ -1,35 +1,27 @@
 // js/main.js
 // Un module par chapitre, dans l'ordre du récit
 //import * as ch01 from "./chapitres/ch-01.js";
-import "./chapitres/ch-02.js";
-import "./chapitres/ch-03.js";
-import "./chapitres/ch-04.js";
-import "./chapitres/ch-05.js";
-import "./chapitres/ch-06.js";
+import * as ch01 from "./chapitres/ch-01.js";
+import * as ch02 from "./chapitres/ch-02.js";
+import * as ch03 from "./chapitres/ch-03.js";
+import * as ch04 from "./chapitres/ch-04.js";
+import * as ch05 from "./chapitres/ch-05.js";
+import * as ch06 from "./chapitres/ch-06.js";
+import { createProgressBar } from "./progression.js";
  
 // ... un import par chapitre
 
-
-import { createProgressBar } from "./progression.js";
- 
-const chaptersNodeList = document.querySelectorAll(".chapitre");
- 
-const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
-  id: section.id,                                  // "la-foret"
-  titre: section.querySelector("h2").textContent,  // "La forêt"
-}));
- 
-/* Pour la démo seulement : le composant, rangé dans une variable globale,
-  accessible dans la console (essayez nav.activeChapterIndex = 2). */
 window.progress = createProgressBar();
 
+gsap.registerPlugin(ScrollTrigger);
 
+const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 
-async function loadProjects() {
-    const response = await fetch('./js/main.js');
-    const projects = await response.json();
-    return projects;
-}
+chapterModules.forEach((chapterModule) => {
+  if (typeof chapterModule.animate === "function") {
+    chapterModule.animate(document.body);
+  }
+});
 
 // Une section par chapitre : le texte (commun à tous),
 // puis le média, créé par le module du chapitre
