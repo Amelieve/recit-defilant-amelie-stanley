@@ -12,7 +12,9 @@ export function createMedia(chapter) {
 
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
-export function animate(section, chapter) {
+
+//export function animate(section, chapter) {
+
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
@@ -60,5 +62,6 @@ gsap.fromTo(".vetement_transition img", {
     invalidateOnRefresh: true,
   },
 });
-}
+
+//}
 
