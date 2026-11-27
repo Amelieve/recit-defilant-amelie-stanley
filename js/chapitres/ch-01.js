@@ -1,17 +1,7 @@
 export function createMedia(chapter) {
   // Un point de départ : un <p> par paragraphe de chapter.texte.
   // Texte et images en alternance? Voir plus haut, dans les données.
-    const MOVIE_URL = "https://imdb.iamidiotareyoutoo.com/justwatch?q=Obsession&L=en_IN";
 
-  async function movieWatch() {
-    const response = await fetch(MOVIE_URL);
-    if (!response.ok) {
-      throw new Error("Film introuvable (" + response.status + ")");
-    }
-    const data = await response.json();
-    console.log("data fetch", data); // d'abord, regardez ce qui arrive
-    return data.description[4].offers[0].name; // 7 valeurs
-  }
 
 
   const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
@@ -29,6 +19,10 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
+
+
+
+
   const tllll = gsap.timeline({
     scrollTrigger: {
       trigger: ".animation_amelie",

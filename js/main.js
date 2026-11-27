@@ -8,6 +8,23 @@ import * as ch04 from "./chapitres/ch-04.js";
 import * as ch05 from "./chapitres/ch-05.js";
 import * as ch06 from "./chapitres/ch-06.js";
 import { createProgressBar } from "./progression.js";
+
+
+    const MOVIE_URL = "https://imdb.iamidiotareyoutoo.com/justwatch?q=Obsession&L=en_IN";
+
+  async function movieWatch() {
+    const response = await fetch(MOVIE_URL);
+    if (!response.ok) {
+      throw new Error("Film introuvable (" + response.status + ")");
+    }
+    const data = await response.json();
+    console.log("data fetch", data); // d'abord, regardez ce qui arrive
+    return data.description[4].offers[0].name; // 7 valeurs
+  }
+
+  
+
+
  
 // ... un import par chapitre
 
@@ -37,6 +54,9 @@ function createChapter(chapter, chapterModule) {
 }
 
 async function init() {
+
+      const streamingList = await movieWatch();
+    console.log(streamingList);
   // 1. Charger les chapitres (voir « Du JSON aux chapitres »)
  // const chapters = await loadChapters();
 
