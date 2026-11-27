@@ -87,35 +87,23 @@ gsap.fromTo(
     },
   },
 );
+
+const MOVIE_URL = "https://imdb.iamidiotareyoutoo.com/justwatch?q=Obsession&L=en_IN";
+
+async function movieWatch() {
+const response = await fetch(MOVIE_URL);
+if (!response.ok) {
+throw new Error("Film introuvable (" + response.status + ")");
+ }
+const data = await response.json();
+console.log("data fetch",data); // d'abord, regardez ce qui arrive
+return data.description[4].offers[0].name; // 7 valeurs
+}
+
 }
 
 console.log("chapitre 1");
 
 
 
-// js/chapitres/ch-05.js
-//const MOVIE_URL = "https://imdb.iamidiotareyoutoo.com/justwatch?q=Obsession&L=en_IN";
 
-//async function movieWatch() {
-// const response = await fetch(MOVIE_URL);
-// if (!response.ok) {
-//   throw new Error("Film introuvable (" + response.status + ")");
-// }
-// const data = await response.json();
-// console.log("data fetch",data); // d'abord, regardez ce qui arrive
-//return data.description[4].offers[0].name; // 7 valeurs
-//}
-
-//async function movieWatch(section) {
-//let temperatures;
-//try {
-//   temperatures = await loadMovie();
-// } catch (error) {
-//  console.error(error);
-// Valeurs de secours : le récit continue
-//  temperatures = [4, 6, 3, 2, 5, 7, 4];
-// section.querySelector(".api").textContent =
-//    "Données hors ligne : relevé du 13 novembre";
-//}
-// ... construire la forme avec temperatures
-//}
