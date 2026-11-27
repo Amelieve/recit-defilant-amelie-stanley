@@ -4,27 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/commun.css">
-    <link rel="stylesheet" href="css/chapitres/ch-01.css">
-    <link rel="stylesheet" href="css/chapitres/ch-02.css">
-     <link rel="stylesheet" href="css/chapitres/ch-03.css">
-      <link rel="stylesheet" href="css/chapitres/ch-04.css">
-    <link rel="stylesheet" href="css/chapitres/ch-05.css">
-    <link rel="stylesheet" href="css/chapitres/ch-06.css">
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-    <script src="js/chapitres/ch-01.js" defer></script>
-    <script src="js/chapitres/ch-02.js" defer></script>
-    <script src="js/chapitres/ch-05.js" defer></script>
-    <script src="js/chapitres/ch-06.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-    <script src="js/chapitres/ch-01.js" defer></script>
-    <script src="js/chapitres/ch-03.js" defer></script>
-    <script src="js/chapitres/ch-04.js" defer></script>
+    <title>recit-defilant</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+
+    <div id="barre-progression" v-cloak>
+      <div
+        class="progression"
+        :style="{ transform: 'scaleX(' + progress + ')' }"
+      ></div>
+    </div>
+
     <section id="obsession">
         <div class="animation_amelie">
             <img class="bang" src="assets/image/ch_01/BANG.png" alt="Bang Image" />
@@ -58,7 +50,7 @@
                 l'obsession la plus totale.
                 Faites attention à ce que vous souhaitez !
             </p>
-
+            <div class="api"></div>
         </div>
 
         </div>
@@ -154,7 +146,7 @@
             </div>
         </div>
 
-        <section id="maquillage" class="detail_section">
+        <div id="maquillage" class="detail_section">
             <div class="detail_heading makeup_heading">
                 <p class="production_label">Résultat maquillage</p>
                 <h3>Maquillage</h3>
@@ -180,9 +172,9 @@
                     <p>Le choix des vêtements permet également de représenter l'évolution psychologique des personnages. Blair James, responsable de la conception des costumes, explique que Nikki est d'abord associée au bleu, avant de passer progressivement à d'autres couleurs. Le rouge devient toutefois sa couleur signature, puisqu'elle est la seule à le porter dans le film. Ce choix permet de distinguer Nikki des autres personnages et de souligner sa transformation. De plus, ses bijoux évoluent également au fil du récit : elle porte principalement des accessoires argentés, qui deviennent dorés lors de son rendez-vous avec Bear, rappelant ainsi le style de Sarah. La costumière explique aussi qu'après le souhait, les vêtements de Nikki sont davantage choisis en fonction des goûts de Bear plutôt que des siens. Cette transformation vestimentaire illustre donc progressivement la perte de sa personnalité et de son individualité.</p>
                 </div>
             </div>
-        </section>
+        </div>
 
-        <section id="moodboard" class="detail_section detail_section--light">
+        <div id="moodboard" class="detail_section detail_section--light">
             <div class="detail_heading">
                 <p class="production-label">Références visuelles</p>
                 <h3>Moodboard</h3>
@@ -198,7 +190,7 @@
                     <p>Le choix des vêtements permet également de représenter l'évolution psychologique des personnages. Blair James, responsable de la conception des costumes, explique que Nikki est d'abord associée au bleu, avant de passer progressivement à d'autres couleurs. Le rouge devient toutefois sa couleur signature, puisqu'elle est la seule à le porter dans le film. Ce choix permet de distinguer Nikki des autres personnages et de souligner sa transformation. De plus, ses bijoux évoluent également au fil du récit : elle porte principalement des accessoires argentés, qui deviennent dorés lors de son rendez-vous avec Bear, rappelant ainsi le style de Sarah. La costumière explique aussi qu'après le souhait, les vêtements de Nikki sont davantage choisis en fonction des goûts de Bear plutôt que des siens. Cette transformation vestimentaire illustre donc progressivement la perte de sa personnalité et de son individualité.</p>
                 </div>
             </div>
-        </section>
+        </div>
     </section>
     <section id="tournage">
         <div class="tournage_hero">
@@ -261,12 +253,12 @@
             <img class="foule_proche" src="assets/image/foule_proche.png" alt="Foule proche">
         </div>
     </section>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-    <script src="js/chapitres/ch-01.js" defer></script>
-    <script src="js/chapitres/ch-06.js" defer></script>
+    
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js"></script>
+    <script src="./js/main.js" type="module"></script>
+ 
 </body>
 
 </html>
