@@ -16,31 +16,56 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
-  const foule = gsap.timeline({
-  repeat: -1,
-  repeatDelay: 1,
-});
+  const foule = gsap.timeline();
 
-foule.fromTo(".foule_loin", {
-    rotation: 0.3,
+  foule.fromTo(".foule_loin", {
+    rotation: 2,
 }, {
     rotation: -2,
-    duration: 3,
+    duration: 1,
     ease: "sine.inOut",
+    repeat: -1,
+    yoyo: true,
+    repeatDelay: 0,
 })
 .fromTo(".foule_centre", {
-    rotation: -4,
+    rotation: -2,
 }, {
-    rotation: 4,
-    duration: 3,
+    rotation: 2,
+    duration: 1.5,
     ease: "sine.inOut",
+    repeat: -1,
+    yoyo: true,
+    repeatDelay: 0,
 }, "<")
 .fromTo(".foule_proche", {
     rotation: 1,
 }, {
     rotation: -1,
-    duration: 3,
+    duration: 2,
     ease: "sine.inOut",
+    repeat: -1,
+    yoyo: true,
+    repeatDelay: 0,
+}, "<")
+.fromTo(".tete", {
+    rotation: 3,
+}, {
+    rotation: -6,
+    duration: 2,
+    ease: "sine.inOut",
+    repeat: -1,
+    yoyo: true,
+    repeatDelay: 0.3,
+}, "<")
+.fromTo(".corps", {
+    rotation: 1,
+}, {
+    rotation: -2,
+    duration: 2,
+    ease: "sine.inOut",
+    repeat: -1,
+    yoyo: true,
+    repeatDelay: 0.3,
 }, "<");
 }
-

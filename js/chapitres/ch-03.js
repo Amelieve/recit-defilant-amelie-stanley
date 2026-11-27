@@ -49,14 +49,13 @@ gsap.fromTo(".vetement_transition img", {
   rotation: 0,
 }, {
   x: "100vw",
-  xPercent: 0,
+  xPercent: 100,
   yPercent: -50,
   rotation: 0,
   ease: "none",
   scrollTrigger: {
-    trigger: ".production_gallery",
+    trigger: ".vetement_transition",
     start: "top bottom",
-    end: "top 20%",
     scrub: 1,
     invalidateOnRefresh: true,
   },
