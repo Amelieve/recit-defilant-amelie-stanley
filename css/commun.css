@@ -1,3 +1,30 @@
 html {
     margin: 0;
 }
+
+[v-cloak] { display: none; }
+
+.progression {
+  position: fixed;
+  inset: 0 0 auto 0;
+  width: 100%;
+  height: 10px;
+  background: var(--accent, #c73535);
+  transform: scaleX(0);
+  transform-origin: left;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.chapitres-nav {
+  position: fixed;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.chapitres-nav a.actif {
+  font-weight: 700;
+  color: var(--accent, #c73535);
+}
