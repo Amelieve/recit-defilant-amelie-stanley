@@ -45,50 +45,24 @@ function createChapter(chapter) {
  
     return `
  
-        <article class="project-card project-card--featured">
- 
-            <div class="project-visual project-visual--space">
- 
-                <a
-                    href="${projectUrl}"
-                    class="project-image-link"
-                    aria-label="Voir le projet ${chapter.title}"
-                >
-                    <img
-                        src="${chapter.image}"
-                        alt="${chapter.title}"
-                        class="project-image"
-                    >
-                </a>
- 
-                <span class="project-year">
-                    ${chapter.year}
-                </span>
- 
-            </div>
- 
-            <div class="project-content">
- 
-                <div class="project-tags">
-                ${chapter.category.map(category => `<span>${category}</span>`).join('')}
+           <section class="chapitre" id="simpsons">
+        <div>
+            <h2>Treehouse of Horror II</h2>
+            <h3>Obsession a été un succès monumental, mais d’où est venu l’idée?</h3>
+            <div class="animation_simpsons">
+                <img class="simpsons" src="assets/image/tele_simpsons.png" alt="Ecran_simpsons">
+                <img class="ecran_noir" src="assets/image/tele_noir.png" alt="Ecran_noir">
+                <div class="description_simpsons">
+                    <p>Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film
+                        d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des
+                        Simpsons qu'il a trouvé son inspiration. Dans cet épisode, on voit Homer acheter une patte de
+                        singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de
+                        l'obsession en remplaçant la patte de singe par le One Wish Willow. </p>
                 </div>
- 
-                <h1>${chapter.title}</h1>
- 
-                <p class="project-description">
-                    ${chapter.description}
-                </p>
- 
-                <a
-                    href="${projectUrl}"
-                    class="project-link"
-                >
-                    Voir le projet <span>→</span>
-                </a>
- 
+                <img class="television" src="assets/image/frame_tele.png" alt="Télévision">
             </div>
- 
-        </article>
+        </div>
+    </section>
     `;
 }
 // Fonction qui initalise la page du projet
