@@ -5,8 +5,7 @@ export function createMedia(chapter) {
 
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
-    ${paragraphs}
-    <div class="foret"></div>
+   ddd444
   `;
 }
 

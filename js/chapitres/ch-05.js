@@ -1,4 +1,6 @@
-gsap.registerPlugin(ScrollTrigger);
+export function createMedia(chapter) {
+  return `ddd5555`;
+}
 
 const bilboard = gsap.timeline({
 scrollTrigger: {

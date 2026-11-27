@@ -1,92 +1,12 @@
 [
-  {
-    "id": "obsession",
-    "numero": 1,
-    "titre": "Obsession",
-    "responsable": "Amélie",
-    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
-    "contenu": {
-      "calques": [
-        {"src": "assets/image/BANG.png" },
-        {"src": "assets/image/wish_01.png"},
-        {"src": "assets/image/wish_02.png"}
-      ]
-    },
-    "subtitle": "",
-    "text2": "",
-    "image2": "",
-    "text3": ""
-  },
+
   {
     "id": "simpsons",
     "title":"Treehouse of Horror II" ,
     "texte_01": "Obsession a été un succès monumental, mais d’où est venu l’idée?",
     "image_tele_simpsons": "assets/image/tele_simpsons.png",
     "tele_noir": "assets/image/tele_noir.png",
-    "texte_description": "Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film
-                        d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des
-                        Simpsons qu'il a trouvé son inspiration. Dans cet épisode, on voit Homer acheter une patte de
-                        singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de
-                        l'obsession en remplaçant la patte de singe par le One Wish Willow.",
+    "texte_description": "Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des Simpsons qu'il a trouvé son inspiration. Dans cet épisode, on voit Homer acheter une patte de singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de l'obsession en remplaçant la patte de singe par le One Wish Willow." ,
     "tele": "assets/image/frame_tele.png"
-  },
-  {
-    "id": "production",
-    "numero": 3,
-    "titre": "De zéro",
-    "responsable": "Amélie",
-    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
-    "contenu": {
-      "calques": []
-    },
-    "subtitle": "",
-    "text2": "",
-    "image2": "",
-    "text3": ""
-  },
-  {
-    "id": "tournage",
-    "numero": 4,
-    "titre": "Créativité",
-    "responsable": "Amélie",
-    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
-    "contenu": {
-      "calques": []
-    },
-    "subtitle": "",
-    "text2": "",
-    "image2": "",
-    "text3": ""
-  },
-  {
-    "id": "promotion",
-    "numero": 5,
-    "titre": "724-876-9554",
-    "responsable": "Stanley",
-    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
-    "contenu": {
-      "calques": []
-    },
-    "subtitle": "",
-    "text2": "",
-    "image2": "",
-    "text3": ""
-  },
-  {
-    "id": "accueil",
-    "numero": 6,
-    "titre": "93%",
-    "responsable": "Stanley",
-    "contenu": {
-      "calques": [
-        {"src": "assets/image/foule_loin.png"},
-        {"src": "assets/image/foule_centre.png"},
-        {"src": "assets/image/foule_proche.png"}
-      ]
-    },
-    "subtitle": "",
-    "text2": "",
-    "image2": "",
-    "text3": ""
   }
 ]

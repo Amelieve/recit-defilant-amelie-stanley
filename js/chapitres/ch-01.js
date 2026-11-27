@@ -57,3 +57,16 @@ gsap.fromTo(".description-car", {
         scrub: 1,
     }
 });
+
+
+export function createMedia(chapter) {
+  return `<h3>"${chapter.texte_01}"</h3>
+            <div class="animation_simpsons">
+                <img class="simpsons" src="${chapter.image_tele_simpsons}" alt="Ecran_simpsons">
+                <img class="ecran_noir" src="${chapter.tele_noir}" alt="Ecran_noir">
+                <div class="description_simpsons">
+                    <p>${chapter.texte_description}</p>
+                </div>
+                <img class="television" src="${chapter.tele}" alt="Télévision">
+            </div>`;
+}

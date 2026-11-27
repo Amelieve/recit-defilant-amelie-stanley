@@ -1,5 +1,7 @@
 
-gsap.registerPlugin(ScrollTrigger);
+export function createMedia(chapter) {
+  return `dddd666`;
+}
 
 const foule = gsap.timeline({
 scrollTrigger: {
