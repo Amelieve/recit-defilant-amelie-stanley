@@ -22,7 +22,7 @@
     box-sizing: border-box;
     padding:26px 22px;
     background: #1b1b1c;
-    height: 100vh;
+    min-height: 100vh;
 }
 
 .production_cast h3 {
