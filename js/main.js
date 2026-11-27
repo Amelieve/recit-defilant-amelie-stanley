@@ -35,7 +35,7 @@ window.nav = createNavigation(tableauChapitres);
 
 // Charge les projets depuis le fichier JSON
 async function loadChapter() {
-    const response = await fetch('./data/projets.json');
+    const response = await fetch('./data/data.json');
     const projects = await response.json();
     return projects;
 }
@@ -47,19 +47,15 @@ function createChapter(chapter) {
  
            <section class="chapitre" id="simpsons">
         <div>
-            <h2>Treehouse of Horror II</h2>
-            <h3>Obsession a été un succès monumental, mais d’où est venu l’idée?</h3>
+            <h2>"${chapter.title}"</h2>
+            <h3>"${chapter.texte_01}"</h3>
             <div class="animation_simpsons">
-                <img class="simpsons" src="assets/image/tele_simpsons.png" alt="Ecran_simpsons">
-                <img class="ecran_noir" src="assets/image/tele_noir.png" alt="Ecran_noir">
+                <img class="simpsons" src="${chapter.image_tele_simpsons}" alt="Ecran_simpsons">
+                <img class="ecran_noir" src="${chapter.tele_noir}" alt="Ecran_noir">
                 <div class="description_simpsons">
-                    <p>Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film
-                        d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des
-                        Simpsons qu'il a trouvé son inspiration. Dans cet épisode, on voit Homer acheter une patte de
-                        singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de
-                        l'obsession en remplaçant la patte de singe par le One Wish Willow. </p>
+                    <p>${chapter.texte_description}</p>
                 </div>
-                <img class="television" src="assets/image/frame_tele.png" alt="Télévision">
+                <img class="television" src="${chapter.tele}" alt="Télévision">
             </div>
         </div>
     </section>

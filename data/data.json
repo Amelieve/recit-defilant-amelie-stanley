@@ -19,17 +19,16 @@
   },
   {
     "id": "simpsons",
-    "numero": 2,
-    "titre": "Treehouse of Horror II",
-    "responsable": "Stanley",
-    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
-    "contenu": {
-      "calques": []
-    },
-    "subtitle": "",
-    "text2": "",
-    "image2": "",
-    "text3": ""
+    "title":"Treehouse of Horror II" ,
+    "texte_01": "Obsession a été un succès monumental, mais d’où est venu l’idée?",
+    "image_tele_simpsons": "assets/image/tele_simpsons.png",
+    "tele_noir": "assets/image/tele_noir.png",
+    "texte_description": "Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film
+                        d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des
+                        Simpsons qu'il a trouvé son inspiration. Dans cet épisode, on voit Homer acheter une patte de
+                        singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de
+                        l'obsession en remplaçant la patte de singe par le One Wish Willow.",
+    "tele": "assets/image/frame_tele.png"
   },
   {
     "id": "production",
