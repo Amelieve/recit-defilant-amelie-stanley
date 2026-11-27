@@ -22,7 +22,7 @@
     box-sizing: border-box;
     padding:26px 22px;
     background: #1b1b1c;
-    height: 100vh;
+    min-height: 100vh;
 }
 
 .production_cast h3 {
@@ -46,8 +46,8 @@
 .detail_section {
     box-sizing: border-box;
     padding:26px 22px;
-    background: #f3f3f3;
-    color:#1b1b1c;
+    background: black;
+    color:#0e0e0e;
 }
 
 .production_kicker {
@@ -102,6 +102,11 @@
     gap: 16px;
     max-width: 700px;
     margin: 0 auto;
+}
+
+.gallery_fond {
+background:
+        url("../../assets/image/ch_03/fond_chapitre_03.png") center / cover no-repeat;
 }
 
 .gallery_card {

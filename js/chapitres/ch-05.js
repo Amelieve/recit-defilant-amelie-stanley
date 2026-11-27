@@ -1,9 +1,9 @@
 gsap.registerPlugin(ScrollTrigger);
 
 const bilboard = gsap.timeline({
-scrollTrigger: { 
+scrollTrigger: {
     trigger: ".animation_bilboard",
-    end: "+=200%", 
+    end: "+=200%",
     pin: true,
     markers: true,
   },

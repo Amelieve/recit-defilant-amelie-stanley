@@ -1,10 +1,10 @@
 gsap.registerPlugin(ScrollTrigger);
 
 const tele = gsap.timeline({
-scrollTrigger: { 
+scrollTrigger: {
     trigger: ".animation_simpsons",
     start: "top top",
-    end: "+=200%",  
+    end: "+=200%",
     pin: true,
     markers: true,
   },
