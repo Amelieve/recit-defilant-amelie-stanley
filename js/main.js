@@ -32,20 +32,23 @@ window.nav = createNavigation(tableauChapitres);
 // Charge les projets depuis le fichier JSON
 async function loadChapters() {
   const response = await fetch('./data/data.json');
+  if (!response.ok) {
+    throw new Error(`Impossible de charger data/data.json (${response.status})`);
+  }
   const chapters = await response.json();
   return chapters;
 }
 // Crée les différentes sections de la page du projet
 function createChapter(chapter, chapterModules) {
-  const chaptertUrl = `index.html?project=${encodeURIComponent(chapter.name || chapter.title)}`;
-  // const media = chapterModules.createMedia(chapter);
+  const media = typeof chapterModules.createMedia === "function"
+    ? chapterModules.createMedia(chapter)
+    : "";
 
   return `
- 
     <section class="chapitre" id="${chapter.id}">
         <div>
-            <h2>"${chapter.title}"</h2>
-             ${chapterModules.createMedia(chapter)}
+            <h2>${chapter.title}</h2>
+            ${media}
         </div>
     </section>
     `;
@@ -54,28 +57,30 @@ function createChapter(chapter, chapterModules) {
 async function init() {
   // Cherche l'élément HTML dans lequel le contenu du projet sera affiché
   const recit = document.querySelector('#recit');
-  // Récupère tous les projets du fichier JSON
-  const chapters = await loadChapters();
+  try {
+    // Récupère tous les projets du fichier JSON
+    const chapters = await loadChapters();
 
-  console.table(chapters);
+    recit.innerHTML = chapters
+      .map((chapter, index) => createChapter(
+        chapter,
+        chapterModules[index] || {}
+      ))
+      .join('');
 
-  chapters.forEach((chapter) => {
-    console.log(chapter.title);
-  });
+    chapters.forEach((chapter, index) => {
+      const module = chapterModules[index];
+      const section = recit.querySelector(`#${CSS.escape(chapter.id)}`);
+      if (module && typeof module.animate === "function") {
+        module.animate(section, chapter);
+      }
+    });
 
-
-
-  recit.innerHTML = chapters
-    .map((chapter, index) => createChapter(chapter, chapterModules[index]))
-    .join('');
-
-  chapters.forEach((chapter, index) => {
-    if (typeof chapter.animate === "function") {
-      chapter.animate(document.body);
-    }
-  });
-
-  ScrollTrigger.refresh();
+    ScrollTrigger.refresh();
+  } catch (error) {
+    console.error(error);
+    recit.innerHTML = `<p class="erreur">Impossible de charger les informations du récit.</p>`;
+  }
 }
 
 

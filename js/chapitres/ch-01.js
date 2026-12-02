@@ -1,6 +1,58 @@
-gsap.registerPlugin(ScrollTrigger);
+// js/chapitres/ch-03.js
+// Chapitre 3 : responsable, Prénom
 
-const tl = gsap.timeline({
+// Appelée par main.js pendant la construction de la section.
+// Retourne le HTML du chapitre sous le <h2> : le texte et le média.
+export function createMedia(chapter) {
+  // Un point de départ : un <p> par paragraphe de chapter.texte.
+  // Texte et images en alternance? Voir plus haut, dans les données.
+
+  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
+  return `
+        <div class="animation_amelie">
+            <img class="bang" src="${chapter.image_animation_01}" alt="Bang Image" />
+            <img class="wish01" src="${chapter.image_animation_02}" alt="Partie 01 one wish willow" />
+            <img class="wish02" src="${chapter.image_animation_03}" alt="Partie 02 one wish willow" />
+        </div>
+        <div class="description">
+            <img class="description-car" src="${chapter.image_voiture}" alt="Voiture">
+
+
+            <img class="affiche" src="${chapter.image_affiche}" alt="Affiche du film Obsession">
+
+            <div class="textes">
+
+                <h2>${chapter.title}</h2>
+
+                <p class="information">
+                    "${chapter.information}"
+                </p>
+
+            <p class="texte_description">
+               "${chapter.texte_description}"
+            </p>
+            <div class="api"></div>
+        </div>
+
+        </div>
+        <div class="realisateur">
+            <div class="texte_realisateur">
+                <h2>"${chapter.realisateur}"</h2>
+                <p>
+                    "${chapter.realisateur_texte}"
+                </p>
+            </div>
+        </div>
+  `;
+}
+
+// Appelée par main.js, une fois tout le HTML dans la page.
+// section : l'élément <section> de ce chapitre.
+export function animate(section, chapter) {
+  // Vos animations ici : IntersectionObserver, GSAP...
+  // Cherchez vos éléments DANS la section :
+  // section.querySelector(".foret")
+  const tl = gsap.timeline({
 scrollTrigger: { 
     trigger: ".animation_amelie",
     start: "top top",
@@ -57,16 +109,7 @@ gsap.fromTo(".description-car", {
         scrub: 1,
     }
 });
-
-
-export function createMedia(chapter) {
-  return `<h3>"${chapter.texte_01}"</h3>
-            <div class="animation_simpsons">
-                <img class="simpsons" src="${chapter.image_tele_simpsons}" alt="Ecran_simpsons">
-                <img class="ecran_noir" src="${chapter.tele_noir}" alt="Ecran_noir">
-                <div class="description_simpsons">
-                    <p>${chapter.texte_description}</p>
-                </div>
-                <img class="television" src="${chapter.tele}" alt="Télévision">
-            </div>`;
 }
+
+
+

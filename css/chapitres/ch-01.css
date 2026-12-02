@@ -70,12 +70,14 @@ body {
     max-width: 850px;
     position: relative;
     z-index: 2;
+    color:white;
 }
 
 .textes h1 {
     font-size: clamp(40px, 6vw, 65px);
     margin: 0 0 20px;
     line-height: 1;
+    color:white;
 }
 
 .information {
@@ -83,11 +85,13 @@ body {
     font-weight: bold;
     line-height: 1.6;
     margin-bottom:30px;
+    color:white;
 }
 
 .texte_description {
     font-size:18px;
     line-height:1.7;
+    color:white;
 }
 
 .scene_film {
