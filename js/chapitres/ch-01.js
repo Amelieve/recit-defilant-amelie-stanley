@@ -1,6 +1,29 @@
 // js/chapitres/ch-03.js
 // Chapitre 3 : responsable, Prénom
 
+const MOVIE_URL = "https://imdb.iamidiotareyoutoo.com/justwatch?q=Obsession&L=en_IN";
+
+async function movieWatch() {
+  const response = await fetch(MOVIE_URL);
+  if (!response.ok) {
+    throw new Error("Film introuvable (" + response.status + ")");
+  }
+  const data = await response.json();
+  const offers = data.description?.[4]?.offers;
+
+  const platforms = Array.isArray(offers)
+    ? [...new Set(
+      offers
+        .map((offer) => typeof offer?.name === "string" ? offer.name.trim() : "")
+        .filter(Boolean)
+    )].slice(0, 3)
+    : [];
+  if (!platforms.length) {
+    throw new Error("Aucune offre de visionnement trouvée pour Obsession.");
+  }
+  return platforms;
+}
+
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du chapitre sous le <h2> : le texte et le média.
 export function createMedia(chapter) {
@@ -31,7 +54,9 @@ export function createMedia(chapter) {
             <p class="texte_description">
                "${chapter.texte_description}"
             </p>
-            <div class="api"></div>
+            <div class="api" aria-live="polite">
+                <p>Chargement des options de visionnement...</p>
+            </div>
         </div>
 
         </div>
@@ -52,6 +77,16 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
+  const api = section.querySelector(".api");
+  movieWatch()
+    .then((platforms) => {
+      api.textContent = `Disponible sur : ${platforms.join(", ")}`;
+    })
+    .catch((error) => {
+      console.error("Impossible de charger les options de visionnement.", error);
+      api.textContent = "Options de visionnement indisponibles.";
+    });
+
   const tl = gsap.timeline({
 scrollTrigger: { 
     trigger: ".animation_amelie",
