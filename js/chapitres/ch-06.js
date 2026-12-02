@@ -33,7 +33,6 @@ export function animate(section, chapter) {
 scrollTrigger: {
     trigger: ".animation_cinema",
     start: "top top",
-    pin: true,
   },
 })
   

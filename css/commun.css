@@ -28,3 +28,7 @@ html {
   font-weight: 700;
   color: var(--accent, #c73535);
 }
+
+h2 {
+  display: none;
+}

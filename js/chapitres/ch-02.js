@@ -29,13 +29,14 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
-  const tele = gsap.timeline({
+const tele = gsap.timeline({
 scrollTrigger: { 
     trigger: ".animation_simpsons",
     start: "top top",
-    end: "+=200%",  
+    end: "+=200%",
     pin: true,
     markers: true,
+    scrub: 1,
   },
 });
 tele.fromTo(".ecran_noir", {
