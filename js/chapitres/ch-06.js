@@ -7,18 +7,18 @@ export function createMedia(chapter) {
     return `
     <h2>"${chapter.title}"</h2>
         <div class="animation_cinema">
-            <img class="ecran" src="${chapter.ecran}" alt="Ecran">
-            <img class="corps" src="${chapter.nikki_corp}" alt="Nikki_corps">
-            <img class="tete" src="${chapter.nikki_tete}" alt="Nikki_tete">
-            <div class="description_accueil">
+            <img class="calque ecran proche" src="${chapter.ecran}" alt="Ecran">
+            <img class="calque corps loin" src="${chapter.nikki_corp}" alt="Nikki_corps">
+            <img class="calque tete loin" src="${chapter.nikki_tete}" alt="Nikki_tete">
+            <div class="calque description_accueil">
                 <p>
                    "${chapter.texte_description}"
                 </p>
             </div>
-            <img class="cinema" src="${chapter.cinema}" alt="Cinema">
-            <img class="foule_loin" src="${chapter.foule_loin}" alt="Foule loin">
-            <img class="foule_centre" src="${chapter.foule_centre}" alt="Foule cente">
-            <img class="foule_proche" src="${chapter.foule_proche}" alt="Foule proche">
+            <img class="calque cinema proche" src="${chapter.cinema}" alt="Cinema">
+            <img class="calque foule_loin loin" src="${chapter.foule_loin}" alt="Foule loin">
+            <img class="calque foule_centre centre" src="${chapter.foule_centre}" alt="Foule cente">
+            <img class="calque foule_proche proche" src="${chapter.foule_proche}" alt="Foule proche">
         </div>
   `;
 }
