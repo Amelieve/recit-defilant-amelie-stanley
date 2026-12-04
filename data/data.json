@@ -18,10 +18,10 @@
     "id": "simpsons",
     "title":"Treehouse of Horror II" ,
     "texte_01": "Obsession a été un succès monumental, mais d’où est venu l’idée?",
-    "image_tele_simpsons": "assets/image/tele_simpsons.png",
+    "image_tele_simpsons": "assets/image/tele-simpsons.webp",
     "tele_noir": "assets/image/tele_noir.png",
     "texte_description": "Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des Simpsons qu'il a trouvé son inspiration. Dans cet épisode, on voit Homer acheter une patte de singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de l'obsession en remplaçant la patte de singe par le One Wish Willow." ,
-    "tele": "assets/image/frame_tele.png"
+    "tele": "assets/image/frame-tele.webp"
   },
 
   {
@@ -36,7 +36,7 @@
     "nom_inde":"Inde Navarette", 
     "date_minde":"Née le 3 mars 2001", 
     "texte_inde":"Elle travaille pour la quatrième fois avec Capstone.", 
-    "image_vetement":"assets/image/ch_03/clothing_rack.png", 
+    "image_vetement":"assets/image/ch_03/clothing-rack.webp", 
     "title_02":"Références",
     "moodboard":"assets/image/ch_03/moodboard.webp",
     "moodboard_02":"assets/image/ch_03/moodboard_02.webp",
@@ -51,8 +51,8 @@
   {
     "id": "Tournage",
     "title":"Tournage",
-    "tournage_03":"assets/image/ch_04/tournage_03.png",
-    "tournage_03_ferme":"assets/image/ch_04/tournage_03_ferme.png",
+    "tournage_03":"assets/image/ch_04/tournage-03.webp",
+    "tournage_03_ferme":"assets/image/ch_04/tournage-03-ferme.jpg",
     "coulisse":"Dans les coulisses",
     "tournage_04":"assets/image/ch_04/tournage_04.jpg",
     "tournage_02":"assets/image/ch_04/tournage_02.jpg",
