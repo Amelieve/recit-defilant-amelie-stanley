@@ -30,6 +30,10 @@ export function createMedia(chapter) {
   // Un point de départ : un <p> par paragraphe de chapter.texte.
   // Texte et images en alternance? Voir plus haut, dans les données.
 
+
+
+  const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
+
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
         <div class="animation_amelie">
@@ -142,8 +146,12 @@ gsap.fromTo(".description-car", {
         end: "+=150%",
         pin: true,
         scrub: 1,
-    }
-});
+      },
+    },
+  );
+
+
+
 }
 
 
