@@ -1,13 +1,4 @@
-html,
-body {
-    margin: 0;
-    width: 100%;
-}
 
-#obsession {
-    background-color:#2B2B2B;
-    color:white;
-}
 
 html,
 body {
@@ -34,12 +25,13 @@ body {
 }
 
 .animation_amelie .wish01 {
-    left: 35%;
+    left: 22%;
 }
 
 .animation_amelie .wish02 {
-    left: 65%;
+    left: 50%;
 }
+
 
 .description {
     width: 100vw;

@@ -14,15 +14,15 @@ export function createMedia(chapter) {
         <div class="tournage_content">
             <article class="tournage_histoire">
                 <div class="tournage_copy">
-                    <p class="tournage_label">"${chapter.coulisse}" </p>
-                    <p> "${chapter.texte_description}" </p>
+                    <p class="tournage_label">${chapter.coulisse} </p>
+                    <p>${chapter.texte_description} </p>
                 </div>
                 <img src="${chapter.tournage_02}">
             </article>
             <article class="tournage_histoire">
                 <div class="tournage_copy">
-                    <p class="tournage_label">"${chapter.coulisse}"</p>
-                    <p>"${chapter.texte_description_02}" </p>
+                    <p class="tournage_label">${chapter.coulisse}</p>
+                    <p>${chapter.texte_description_02} </p>
                 </div>
                 <img src="${chapter.tournage_04}">
             </article>
