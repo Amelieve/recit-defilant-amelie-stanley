@@ -57,3 +57,21 @@ Finir mes animations
 
 5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Création de médias
+
+## 5 questions - 2 décembre
+
+1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+Instauration du JSON et de l'API
+
+2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+JSON mais avec les notes de cours, j'ai réussi à surmonter les problèmes
+
+3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+API
+
+4. Quelle est ma prochaine étape concrète?
+Finir mes animation + version mobile
+
+5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Rien
+

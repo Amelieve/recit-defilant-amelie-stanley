@@ -1,12 +1,25 @@
-export function createMedia(chapter) {
-  // Un point de départ : un <p> par paragraphe de chapter.texte.
-  // Texte et images en alternance? Voir plus haut, dans les données.
-  const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
+// js/chapitres/ch-03.js
+// Chapitre 3 : responsable, Prénom
 
-  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-  return `
-    ${paragraphs}
-    <div class="foret"></div>
+// Appelée par main.js pendant la construction de la section.
+// Retourne le HTML du chapitre sous le <h2> : le texte et le média.
+export function createMedia(chapter) {
+    return `
+    <h2>"${chapter.title}"</h2>
+        <div class="animation_cinema">
+            <img class="calque ecran proche" src="${chapter.ecran}" alt="Ecran">
+            <img class="calque corps loin" src="${chapter.nikki_corp}" alt="Nikki_corps">
+            <img class="calque tete loin" src="${chapter.nikki_tete}" alt="Nikki_tete">
+            <div class="calque description_accueil">
+                <p>
+                   "${chapter.texte_description}"
+                </p>
+            </div>
+            <img class="calque cinema proche" src="${chapter.cinema}" alt="Cinema">
+            <img class="calque foule_loin loin" src="${chapter.foule_loin}" alt="Foule loin">
+            <img class="calque foule_centre centre" src="${chapter.foule_centre}" alt="Foule cente">
+            <img class="calque foule_proche proche" src="${chapter.foule_proche}" alt="Foule proche">
+        </div>
   `;
 }
 
@@ -16,8 +29,13 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
-  const foule = gsap.timeline();
-
+  const foule = gsap.timeline({
+scrollTrigger: {
+    trigger: ".animation_cinema",
+    start: "top top",
+  },
+})
+  
   foule.fromTo(".foule_loin", {
     rotation: 2,
 }, {
@@ -68,4 +86,7 @@ export function animate(section, chapter) {
     yoyo: true,
     repeatDelay: 0.3,
 }, "<");
+
+
 }
+

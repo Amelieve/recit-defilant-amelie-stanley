@@ -1,24 +1,52 @@
-gsap.registerPlugin(ScrollTrigger);
+// js/chapitres/ch-03.js
+// Chapitre 3 : responsable, Prénom
 
+// Appelée par main.js pendant la construction de la section.
+// Retourne le HTML du chapitre sous le <h2> : le texte et le média.
+export function createMedia(chapter) {
+   return `
+      <h2>"${chapter.title}"</h2>
+        <div class="animation_bilboard">
+            <div class="bilboard">
+                <img class="ecriture_calme" src="${chapter.ecriture_calme}" alt="calme">
+                <img class="ecriture_inquiet" src="${chapter.ecriture_inquiet}" alt="inquiet">
+                <img class="ecriture_panique" src="${chapter.ecriture_panique}" alt="panique">
+            </div>
+            <div class="description_promotion">
+                <p>"${chapter.texte_description}"</p>
+            </div>
+        </div>
+  `;
+}
+
+// Appelée par main.js, une fois tout le HTML dans la page.
+// section : l'élément <section> de ce chapitre.
+export function animate(section, chapter) {
+  // Vos animations ici : IntersectionObserver, GSAP...
+  // Cherchez vos éléments DANS la section :
+  // section.querySelector(".foret")
 const bilboard = gsap.timeline({
 scrollTrigger: {
-    trigger: ".animation_bilboard",
-    end: "+=200%",
-    pin: true,
-    markers: true,
+        trigger: ".animation_bilboard",
+        start: "top top",
+        end: "+=200%",
+        pin: true,
+        markers: true,
+        scrub: 1,
   },
-});
+})
+
 bilboard.fromTo(".ecriture_inquiet", {
     opacity: 0,
 }, {
     opacity: 1,
-    duration: 1,
-    ease: "linear",
+    ease: "none",
 })
 bilboard.fromTo(".ecriture_panique", {
     opacity: 0,
 }, {
     opacity: 1,
-    duration: 1,
-    ease: "linear",
+    ease: "none",
 })
+}
+
