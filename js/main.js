@@ -9,22 +9,22 @@ import * as ch06 from "./chapitres/ch-06.js";
 import { createProgressBar } from "./progression.js";
 
 
-    const MOVIE_URL = "https://imdb.iamidiotareyoutoo.com/justwatch?q=Obsession&L=en_IN";
+const MOVIE_URL = "https://imdb.iamidiotareyoutoo.com/justwatch?q=Obsession&L=en_IN";
 
-  async function movieWatch() {
-    const response = await fetch(MOVIE_URL);
-    if (!response.ok) {
-      throw new Error("Film introuvable (" + response.status + ")");
-    }
-    const data = await response.json();
-    console.log("data fetch", data); // d'abord, regardez ce qui arrive
-    return data.description[4].offers[0].name; // 7 valeurs
+async function movieWatch() {
+  const response = await fetch(MOVIE_URL);
+  if (!response.ok) {
+    throw new Error("Film introuvable (" + response.status + ")");
   }
+  const data = await response.json();
+  console.log("data fetch", data); // d'abord, regardez ce qui arrive
+  return data.description[4].offers[0].name; // 7 valeurs
+}
 
-  
 
 
- 
+
+
 // ... un import par chapitre
 
 import { createNavigation } from "./navigation.js";
@@ -35,17 +35,12 @@ gsap.registerPlugin(ScrollTrigger);
 
 const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 
-
 const listeChapitres = document.querySelectorAll(".chapitre");
-
 
 const tableauChapitres = Array.from(listeChapitres).map((section) => ({
   id: section.id,
   titre: section.querySelector("h2").textContent
 }));
-
-
-window.nav = createNavigation(tableauChapitres);
 
 // Charge les projets depuis le fichier JSON
 async function loadChapters() {
@@ -86,6 +81,9 @@ async function init() {
       ))
       .join('');
 
+
+
+
     chapters.forEach((chapter, index) => {
       const module = chapterModules[index];
       const section = recit.querySelector(`#${CSS.escape(chapter.id)}`);
@@ -94,6 +92,10 @@ async function init() {
       }
     });
 
+
+    createNavigation(chapters);
+    console.log(chapters);
+    
     ScrollTrigger.refresh();
   } catch (error) {
     console.error(error);

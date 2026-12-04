@@ -18,10 +18,11 @@ html {
 
 .chapitres-nav {
   position: fixed;
+  color: white;
   top: 50%;
   right: 1rem;
   transform: translateY(-50%);
-  z-index: 10;
+  z-index: 1000;
 }
 
 .chapitres-nav a.actif {
