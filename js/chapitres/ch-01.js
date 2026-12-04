@@ -48,11 +48,11 @@ export function createMedia(chapter) {
                 <h2>${chapter.title}</h2>
 
                 <p class="information">
-                    "${chapter.information}"
+                    ${chapter.information}
                 </p>
 
             <p class="texte_description">
-               "${chapter.texte_description}"
+               ${chapter.texte_description}
             </p>
             <div class="api" aria-live="polite">
                 <p>Chargement des options de visionnement...</p>
@@ -64,7 +64,7 @@ export function createMedia(chapter) {
             <div class="texte_realisateur">
                 <h2>"${chapter.realisateur}"</h2>
                 <p>
-                    "${chapter.realisateur_texte}"
+                    ${chapter.realisateur_texte}
                 </p>
             </div>
         </div>

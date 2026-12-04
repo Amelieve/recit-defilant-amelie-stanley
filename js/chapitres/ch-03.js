@@ -5,27 +5,27 @@
 // Retourne le HTML du chapitre sous le <h2> : le texte et le média.
 export function createMedia(chapter) {
    return `
-     <h2>"${chapter.title}"</h2>
+     <h2>${chapter.title}</h2>
         <div class="production_cast">
             <div class="production_intro">
                 <p class="production_label">Équipe de production</p>
-                <h3>"${chapter.acteur}"</h3>
+                <h3>${chapter.acteur}</h3>
             </div>
             <div class="production_people">
                 <article class="production_person">
                     <img src="${chapter.image_michael}" alt="Michael Johnston">
                     <div class="texte_person">
-                        <h4>"${chapter.nom_michael}"</h4>
-                        <p>"${chapter.date_michael}"</p>
+                        <h4>${chapter.nom_michael}</h4>
+                        <p>${chapter.date_michael}</p>
                         <p>"${chapter.texte_michael}"</p>
                     </div>
                 </article>
                 <article class="production_person">
                     <img src="${chapter.image_inde}" alt="Inde Navarette">
                     <div class="texte_person">
-                        <h4>"${chapter.nom_inde}"</h4>
-                        <p>"${chapter.date_inde}"</p>
-                        <p>"${chapter.texte_inde}"</p>
+                        <h4>${chapter.nom_inde}</h4>
+                        <p>${chapter.date_inde}</p>
+                        <p>${chapter.texte_inde}</p>
                     </div>
                 </article>
             </div>
@@ -37,7 +37,7 @@ export function createMedia(chapter) {
             <div class="gallery_fond">
             <div class="production_copy">
                 <p class="production_label">Direction artistique</p>
-                <h3>"${chapter.title_02}"</h3>
+                <h3>${chapter.title_02}</h3>
                 <p>Une ambiance sombre et cinématographique, inspirée par les looks et les références visuelles du projet.
                 </p>
             </div>
@@ -60,14 +60,9 @@ export function createMedia(chapter) {
  
  
         <div id="maquillage" class="detail_section chapitre">
-            <div class="detail_heading makeup_heading">
-                <p class="production_label">Résultat maquillage</p>
-                <h3>Maquillage</h3>
-            </div>
-            <div class="makeup_page">
                 <article class="tournage_histoire">
                 <div class="tournage_copy">
-                    <p> "${chapter.texte_description}" </p>
+                    <p>${chapter.texte_description}</p>
                 </div>
                 <img src="${chapter.maquillage}">
             </article>
@@ -76,7 +71,7 @@ export function createMedia(chapter) {
             <div id="moodboard" class="detail_section detail_section--light">
                <article class="tournage_histoire">
                 <div class="tournage_copy">
-                    <p> "${chapter.texte_description_02}" </p>
+                    <p>${chapter.texte_description_02} </p>
                 </div>
                 <img src="${chapter.vetement}">
             </article>

@@ -1,13 +1,4 @@
-html,
-body {
-    margin: 0;
-    width: 100%;
-}
 
-#obsession {
-    background-color:#2B2B2B;
-    color:white;
-}
 
 html,
 body {
@@ -22,7 +13,7 @@ body {
     position: relative;
     min-height: 100vh;
     background:
-        url("../../assets/image/ch_01/fond_magasin.png") center / cover no-repeat;
+        url("../../assets/image/ch_01/fond-magasin.webp") center / cover no-repeat;
 }
 
 
@@ -34,16 +25,17 @@ body {
 }
 
 .animation_amelie .wish01 {
-    left: 35%;
+    left: 22%;
 }
 
 .animation_amelie .wish02 {
-    left: 65%;
+    left: 50%;
 }
+
 
 .description {
     width: 100vw;
-    min-height: 100vh;
+    height: 100vh;
     box-sizing: border-box;
     position: relative;
     overflow: hidden;
@@ -53,7 +45,7 @@ body {
     gap: 60px;
     padding: 8vh 8vw;
     background:
-        url("../../assets/image/ch_01/nikki_maison.png") center / cover no-repeat;
+        url("../../assets/image/ch_01/nikki-maison.webp") center / cover no-repeat;
 }
 
 .affiche {
@@ -143,7 +135,7 @@ body {
     padding:60px 5%;
     height: 100%;
      background:
-        url("../../assets/image/ch_01/curry_fond.png") center / cover no-repeat;
+        url("../../assets/image/ch_01/curry-fond.webp") center / cover no-repeat;
 }
 
 .texte_realisateur {
