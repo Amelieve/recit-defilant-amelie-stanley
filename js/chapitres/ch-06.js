@@ -5,7 +5,6 @@
 // Retourne le HTML du chapitre sous le <h2> : le texte et le média.
 export function createMedia(chapter) {
     return `
-    <h2>"${chapter.title}"</h2>
         <div class="animation_cinema">
             <img class="calque ecran proche" src="${chapter.ecran}" alt="Ecran">
             <img class="calque corps loin" src="${chapter.nikki_corp}" alt="Nikki_corps">
