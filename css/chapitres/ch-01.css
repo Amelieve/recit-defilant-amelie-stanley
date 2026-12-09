@@ -23,11 +23,13 @@ body {
 }
 
 .animation_amelie .wish01 {
-    left: 22%;
+    left: 24%;
+    top:50%;
 }
 
 .animation_amelie .wish02 {
     left: 50%;
+    top:33%;
 }
 
 
@@ -131,7 +133,7 @@ body {
     justify-content: space-between;
     gap: 50px;
     padding: 60px 5%;
-    height: 100%;
+    height: 70vh;
     background:
         url("../../assets/image/ch_01/curry-fond.webp") center / cover no-repeat;
 }
@@ -176,9 +178,17 @@ body {
         left: 65%;
     }
 
+    .texte_realisateur {
+        transform: translateY(-290px);
+    }
+
+    .texte_realisateur p{
+        font-size:20px;
+    }
+
     .description {
         width: 100%;
-        height: auto;
+        height: 100vh;
         flex-direction: column;
         align-items: flex-start;
         justify-content: center;
@@ -187,10 +197,7 @@ body {
     }
 
     .affiche {
-        width: min(60vw, 230px);
-        max-width: 100%;
-        max-height: 38vh;
-        object-fit: contain;
+       display:none;
     }
 
     .textes {
@@ -199,7 +206,7 @@ body {
     }
 
     .description-car {
-        width: 100vw;
+        width: 1000px;
         right: -20%;
         bottom: -3%;
     }

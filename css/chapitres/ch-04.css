@@ -13,8 +13,8 @@
 
 .tournage_hero img {
     display: block;
-    width: 80%;
-    height: 80%;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     object-position: center center;
 }
@@ -72,13 +72,16 @@
 @media (max-width:900px) {
     .tournage_hero {
         height: 70vh;
-        height: 70svh;
     }
 
-    .tournage_hero img {
-        object-position: left center;
+   .tournage_hero_ouvert,
+    .tournage_hero_ferme {
+        width: 100%;
+        height: 70vh;
+        object-fit: cover;
+        object-position: right center;
+        transform: translateX(3%);
     }
-
 
     .tournage_histoire {
         grid-template-columns: minmax(0, 1fr);
@@ -90,11 +93,13 @@
     .tournage_histoire img {
         grid-row: 1;
         height: auto;
-        max-height: 55vh;
-        aspect-ratio: 4 / 3;
     }
 
     .tournage_histoire .tournage_copy {
         grid-row: 2;
+    }
+
+    .detail_section--light {
+        min-height: 90vh;
     }
 }
