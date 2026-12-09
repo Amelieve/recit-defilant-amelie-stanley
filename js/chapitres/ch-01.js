@@ -9,7 +9,7 @@ async function movieWatch() {
     throw new Error("Film introuvable (" + response.status + ")");
   }
   const data = await response.json();
-  const offers = data.description?.[4]?.offers;
+  const offers = data.description?.[3]?.offers;
 
   const platforms = Array.isArray(offers)
     ? [...new Set(
