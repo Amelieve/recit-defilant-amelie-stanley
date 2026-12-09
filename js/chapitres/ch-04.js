@@ -8,7 +8,7 @@ export function createMedia(chapter) {
    <div class="tournage">
      <h2>"${chapter.title}"</h2>
         <div class="tournage_hero">
-            <img src="${chapter.tournage_03}">
+            <img class="tournage_hero_ouvert" src="${chapter.tournage_03}" >
             <img class="tournage_hero_ferme" src="${chapter.tournage_03_ferme}">
         </div>
         <div class="tournage_content">
