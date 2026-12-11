@@ -10,7 +10,7 @@
     height: 100vh;
     overflow: hidden;
 }
-
+/* Ajuste l'image */
 .tournage_hero img {
     display: block;
     width: 100%;
@@ -18,7 +18,7 @@
     object-fit: cover;
     object-position: center center;
 }
-
+/* Ajuste l'image de la transition */
 .tournage_hero_ferme {
     position: absolute;
     inset: 0;
@@ -31,7 +31,7 @@
     margin: 0 auto;
     padding: 80px 22px;
 }
-
+/* Même CSS que ch-03.css */
 .tournage_histoire {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(260px, 0.72fr);
@@ -68,7 +68,7 @@
     height:100%;
     object-fit: cover;
 }
-
+/* Permet le format mobile */
 @media (max-width:900px) {
     .tournage_hero {
         height: 70vh;
