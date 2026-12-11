@@ -4,17 +4,6 @@ body {
     width: 100%;
 }
 
-#obsession {
-    background-color:#2B2B2B;
-    color:white;
-}
-
-html,
-body {
-    margin: 0;
-    width: 100%;
-}
-
 .animation_amelie {
     display: flex;
     align-items: center;
@@ -22,8 +11,9 @@ body {
     position: relative;
     min-height: 100vh;
     background:
-        url("../../assets/image/ch_01/fond_magasin.png") center / cover no-repeat;
+        url("../../assets/image/ch_01/fond-magasin.webp") center / cover no-repeat;
 }
+
 
 .animation_amelie img {
     position: absolute;
@@ -33,16 +23,19 @@ body {
 }
 
 .animation_amelie .wish01 {
-    left: 35%;
+    left: 24%;
+    top:50%;
 }
 
 .animation_amelie .wish02 {
-    left: 65%;
+    left: 50%;
+    top:33%;
 }
+
 
 .description {
     width: 100vw;
-    min-height: 100vh;
+    height: 100vh;
     box-sizing: border-box;
     position: relative;
     overflow: hidden;
@@ -52,7 +45,7 @@ body {
     gap: 60px;
     padding: 8vh 8vw;
     background:
-        url("../../assets/image/ch_01/nikki_maison.png") center / cover no-repeat;
+        url("../../assets/image/ch_01/nikki-maison.webp") center / cover no-repeat;
 }
 
 .affiche {
@@ -69,30 +62,34 @@ body {
     max-width: 850px;
     position: relative;
     z-index: 2;
+    color: white;
 }
 
 .textes h1 {
     font-size: clamp(40px, 6vw, 65px);
     margin: 0 0 20px;
     line-height: 1;
+    color: white;
 }
 
 .information {
-    font-size:18px;
+    font-size: 18px;
     font-weight: bold;
     line-height: 1.6;
-    margin-bottom:30px;
+    margin-bottom: 30px;
+    color: white;
 }
 
 .texte_description {
-    font-size:18px;
-    line-height:1.7;
+    font-size: 18px;
+    line-height: 1.7;
+    color: white;
 }
 
 .scene_film {
     width: 100vw;
     height: 100vh;
-    margin:0;
+    margin: 0;
     overflow: hidden;
     position: relative;
 }
@@ -110,13 +107,13 @@ body {
 
 
 .scene_film .scene_car {
-    position:absolute;
-    bottom:-30%;
-    right:-10%;
-    width:min(2100px, 100vw);
-    height:auto;
+    position: absolute;
+    bottom: -30%;
+    right: -10%;
+    width: min(2100px, 100vw);
+    height: auto;
     object-fit: contain;
-    z-index:1;
+    z-index: 1;
 }
 
 .description-car {
@@ -130,29 +127,96 @@ body {
 
 
 .realisateur {
-    position:relative;
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap:50px;
-    padding:60px 5%;
-    height: 100%;
-     background:
-        url("../../assets/image/ch_01/curry_fond.png") center / cover no-repeat;
+    gap: 50px;
+    padding: 60px 5%;
+    height: 70vh;
+    background:
+        url("../../assets/image/ch_01/curry-fond.webp") center / cover no-repeat;
 }
 
 .texte_realisateur {
-    width:80%;
+    width: 80%;
     max-width: 650px;
     z-index: 1;
 }
 
 .texte_realisateur h2 {
-    font-size:clamp(70px, 5vw, 60px);
-    margin-bottom:25px;
+    font-size: clamp(70px, 5vw, 60px);
+    margin-bottom: 25px;
 }
 
 .texte_realisateur p {
-    font-size:37px;
-    line-height:1.7;
+    font-size: 37px;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .animation_amelie img {
+        max-width: 90w;
+        max-height: 75vh;
+        object-fit: contain;
+    }
+
+    .animation_amelie .bang {
+        width: 85vw;
+    }
+
+    .animation_amelie .wish01,
+    .animation_amelie .wish02 {
+        width: 70vw;
+    }
+
+    .animation_amelie .wish01 {
+        left: 35%;
+    }
+
+    .animation_amelie .wish02 {
+        left: 65%;
+    }
+
+    .texte_realisateur {
+        transform: translateY(-290px);
+    }
+
+    .texte_realisateur p{
+        font-size:20px;
+    }
+
+    .description {
+        width: 100%;
+        height: 100vh;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 1.5rem;
+        padding: 3rem 1.25rem 5rem;
+    }
+
+    .affiche {
+       display:none;
+    }
+
+    .textes {
+        flex: none;
+        width: 100%;
+    }
+
+    .description-car {
+        width: 1000px;
+        right: -20%;
+        bottom: -3%;
+    }
+
+    .realisateur {
+        box-sizing: border-box;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 1rem;
+        padding: 3rem 1.25rem;
+    }
 }

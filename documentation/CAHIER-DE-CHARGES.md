@@ -44,7 +44,8 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Chapitres 1, 3 et 4 | Amélie | Contenu, intégration, animations |
 | Média animable 1 : Image en calques | Amélie | Préparation et intégration |
 | Média animable 2 : Image en calques | Stanley | Préparation et intégration |
-| Composant Vue : Barre de progression | Amélie | Création de la barre |
+| Composant Vue : Barre de progression | Amélie | Création |
+| Composant Vue : Navigation des chapitres | Stanley | Création |
 | *Fetch* externe et dataviz | Amélie | Intégration |
 | Chargement des chapitres (JSON) | Stanley | Création et intégration |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | Création |

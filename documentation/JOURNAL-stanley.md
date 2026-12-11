@@ -75,4 +75,21 @@ Il faut que j'avance mes animations pour qu'elles soient dynamique et qu'elles c
 5. Si j'ai utilisé l'IA comme source pour un média : pourquoi, et qu'est-ce que ça m'a appris?
 Je n'en ai pas encore utilisé.
 
+## 5 questions - 02 novembre
+
+1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+J'ai fait la navigation et j'ai changé mes animations pour avoir un réel paralaxe et pour avoir des animations plus fluides au scroll.
+
+2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Ma navigation a disparu et j'ai pas réussi a la faire revenir.
+
+3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+J'ai appris a faire la navigation.
+
+4. Quelle est ma prochaine étape concrète?
+Faire les versions finales des animations et organiser le texte.
+
+5. Si j'ai utilisé l'IA comme source pour un média : pourquoi, et qu'est-ce que ça m'a appris?
+Je n'en ai pas encore utilisé.
+
 **Brainstorm FigJam** :https://www.figma.com/board/bOYznR2eTK2fwSUVa2fyE9/Untitled?node-id=0-1&t=05kNhzqu46mebsUT-1

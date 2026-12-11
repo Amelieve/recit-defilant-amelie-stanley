@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>recit-defilant</title>
     <link rel="stylesheet" href="css/style.css">
+    <meta name="robots" content="noindex, nofollow">
 </head>
 
 <body>
@@ -16,14 +17,13 @@
                 <li v-for="(chapter, index) in chapters" :key="chapter.id">
                     <a :href="'#' + chapter.id" :class="{ actif : activeChapterIndex === index }"
                         @click.prevent="goTo(chapter.id)">
-                        {{ chapter.titre }} </a>
+                        {{ chapter.title }} </a>
                 </li>
             </ol>
         </nav>
     </div>
 
-    <section class="chapitre" id="obsession">
-        <h2>test1</h2>
+
     <div id="barre-progression" v-cloak>
       <div
         class="progression"
@@ -31,272 +31,11 @@
       ></div>
     </div>
 
-    <section id="obsession">
-        <div class="animation_amelie">
-            <img class="bang" src="assets/image/ch_01/BANG.png" alt="Bang Image" />
-            <img class="wish01" src="assets/image/ch_01/wish_01.png" alt="Partie 01 one wish willow" />
-            <img class="wish02" src="assets/image/ch_01/wish_02.png" alt="Partie 02 one wish willow" />
-        </div>
-        <div class="description">
-            <img class="description-car" src="assets/image/ch_01/car.png" alt="Voiture">
+    <main id="recit">
+
+    </main>
 
 
-            <img class="affiche" src="assets/image/ch_01/affiche.png" alt="Affiche du film Obsession">
-
-            <div class="textes">
-
-                <h1>OBSESSION</h1>
-
-                <p class="information">
-                    Date de sortie : 15 mai 2025<br>
-                    Écrit et réalisé par Curry Barker
-                </p>
-
-            <p class="texte_description">
-                Et si vous pouviez réaliser votre rêve le plus fou ?
-                Un jeune introverti met la main sur un objet magique
-                capable d'exaucer n'importe quel souhait. Son crush
-                de toujours tombe alors raide dingue de lui… jusqu'à
-                l'obsession la plus totale.
-                Faites attention à ce que vous souhaitez !
-            </p>
-            <div class="api"></div>
-        </div>
-
-        </div>
-        <div class="realisateur">
-            <div class="texte_realisateur">
-                <h2>Curry Barker</h2>
-                <p>
-                    Curry Barker, né le 22 septembre 1999 à Mobile
-                    (Alabama), est un réalisateur, scénariste,
-                    monteur, acteur et humoriste américain.
-
-                    Il s'est fait connaître sur Internet au sein
-                    du duo humoristique That's a Bad Idea aux côtés
-                    de Cooper Tomlinson.
-
-                    Au cinéma, il réalise notamment le film
-                    d'horreur Obsession (2025)
-                </p>
-                <p class="source">
-                    Source : Wikipedia
-                </p>
-            </div>
-        </div>
-    </section>
-    
-    <section class="chapitre" id="simpsons">
-        <h2>test2</h2>
-        <div>
-            <h2>Treehouse of Horror II</h2>
-            <h2>Obsession a été un succès monumental, mais d’où est venu l’idée?</h2>
-            <div class="animation_simpsons">
-                <img class="simpsons" src="assets/image/tele_simpsons.png" alt="Ecran_simpsons">
-                <img class="ecran_noir" src="assets/image/tele_noir.png" alt="Ecran_noir">
-                <div class="description_simpsons">
-                    <p>Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film
-                        d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des
-                        Simpsons qu'il a trouvé son inspiration. Dans cet épisode, on voit Homer acheter une patte de
-                        singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de
-                        l'obsession en remplaçant la patte de singe par le One Wish Willow. </p>
-                </div>
-                <img class="television" src="assets/image/frame_tele.png" alt="Télévision">
-            </div>
-        </div>
-    </section>
-
-    <section>
-        <h2>test3</h2>
-        <div class="production_cast">
-            <div class="production_intro">
-                <p class="production_label">Équipe de production</p>
-                <h3>Les visages du projet</h3>
-            </div>
-            <div class="production_people">
-                <article class="production_person">
-                    <img src="assets/image/ch_03/michael_photo.png" alt="Michael Johnston">
-                    <div class="texte_person">
-                        <h4>Michael Johnston</h4>
-                        <p>Né le 22 février 1996</p>
-                        <p>Notamment connu pour son rôle de Corey dans la série Teen Wolf.</p>
-                    </div>
-                </article>
-                <article class="production_person">
-                    <img src="assets/image/ch_03/inde_photo.png" alt="Inde Navarette">
-                    <div class="texte_person">
-                        <h4>Inde Navarette</h4>
-                        <p>Née le 3 mars 2001</p>
-                        <p>Elle travaille pour la quatrième fois avec Capstone.</p>
-                    </div>
-                </article>
-            </div>
-        </div>
-        <div class="production_gallery">
-            <div class="vetement_transition" aria-hidden="true">
-                <img src="assets/image/ch_03/clothing_rack.png" alt="">
-            </div>
-            <div class="gallery_fond">
-            <div class="production_copy">
-                <p class="production_label">Direction artistique</p>
-                <h3>Références</h3>
-                <p>Une ambiance sombre et cinématographique, inspirée par les looks et les références visuelles du projet.
-                </p>
-            </div>
-            <div class="gallery_grid">
-                <a class="gallery_card gallery_card--moodboard-one" href="#moodboard">
-                    <img src="assets/image/ch_03/moodboard.webp" alt="Moodboard inspirant du projet">
-                </a>
-                <a class="gallery_card gallery_card--moodboard-two" href="#moodboard">
-                    <img src="assets/image/ch_03/moodboard_02.webp" alt="Deuxième moodboard du projet">
-                </a>
-                <a class="gallery_card gallery_card--makeup-one" href="#maquillage">
-                    <img src="assets/image/ch_03/maquillage_niki_01.webp" alt="Maquillage 01">
-                </a>
-                <a class="gallery_card gallery_card--makeup-two" href="#maquillage">
-                    <img src="assets/image/ch_03/maquillage_02.png" alt="Maquillage 02">
-                </a>
-            </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="maquillage" class="detail_section chapitre">
-        <h2>test4</h2>
-        <div class="detail_heading makeup_heading">
-            <p class="production_label">Résultat maquillage</p>
-            <h3>Maquillage</h3>
-        </div>
-        <div class="makeup_page">
-            <div class="makeup_gallery makeup_gallery--first">
-                <img src="assets/image/ch_03/maquillage_02.png" alt="Maquillage 02">
-                <img src="assets/image/ch_03/maquillage_03.webp" alt="Maquillage 03">
-            </div>
-            <div class="detail_text">
-                <p>La première étape du maquillage installe l’identité visuelle du personnage avec des teintes chaudes,
-                    des accents rouges et des traits marqués.</p>
-            </div>
-        </div>
-
-        <div class="makeup_page makeup_page--second">
-            <div class="makeup_gallery makeup_gallery--second">
-                <img src="assets/image/ch_03/maquillage_04.png" alt="Maquillage 04">
-                <img src="assets/image/ch_03/maquillage_05.png" alt="Maquillage 05">
-                <img src="assets/image/ch_03/maquillage_06.png" alt="Maquillage 06">
-                <img src="assets/image/ch_03/maquillage_niki_01.webp" alt="Maquillage final">
-            </div>
-        </div>
-
-        <div id="moodboard" class="detail_section detail_section--light">
-            <div class="detail_heading">
-                <p class="production-label">Références visuelles</p>
-                <h3>Moodboard</h3>
-            </div>
-            <div class="detail_text">
-                <p>Le choix des vêtements permet également de représenter l'évolution psychologique des personnages.
-                    Blair James, responsable de la conception des costumes, explique que Nikki est d'abord associée au
-                    bleu, avant de passer progressivement à d'autres couleurs. Le rouge devient toutefois sa couleur
-                    signature, puisqu'elle est la seule à le porter dans le film. Ce choix permet de distinguer Nikki
-                    des autres personnages et de souligner sa transformation. De plus, ses bijoux évoluent également au
-                    fil du récit : elle porte principalement des accessoires argentés, qui deviennent dorés lors de son
-                    rendez-vous avec Bear, rappelant ainsi le style de Sarah. La costumière explique aussi qu'après le
-                    souhait, les vêtements de Nikki sont davantage choisis en fonction des goûts de Bear plutôt que des
-                    siens. Cette transformation vestimentaire illustre donc progressivement la perte de sa personnalité
-                    et de son individualité.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="chapitre" id="tournage">
-        <h2>test5</h2>
-        <div class="tournage_hero">
-            <img src="assets/image/ch_04/tournage_03.png">
-            <img class="tournage_hero_ferme" src="assets/image/ch_04/tournage_03_ferme.png">
-        </div>
-        <div class="tournage_content">
-            <article class="tournage_histoire">
-                <div class="tournage_copy">
-                    <p class="tournage_label"> Dans les coulisses </p>
-                    <p> Le tournage d’Obsession débute en octobre 2024 dans la région de Los Angeles. Avec un budget
-                        d'environ 750 000 $ et seulement 20 jours de tournage principal, Curry Barker doit faire preuve
-                        de créativité et d'organisation pour concrétiser sa vision. L'équipe travaille principalement
-                        dans de véritables lieux, notamment une maison à Burbank qui sert de décor principal. Avant même
-                        le début de la production, le réalisateur et le directeur de la photographie Taylor Clemons
-                        préparent minutieusement les scènes grâce à des modèles numériques en 3D des décors. Cette
-                        préparation leur permet de planifier les mouvements de caméra et de limiter les prises inutiles.
-                        Malgré les ressources limitées, l'équipe réussit à créer une atmosphère visuelle
-                        particulièrement travaillée. </p>
-                </div>
-                <img src="assets/image/ch_04/tournage_02.jpg">
-            </article>
-            <article class="tournage_histoire">
-                <div class="tournage_copy">
-                    <p class="tournage_label"> Dans les coulisses </p>
-                    <p>Le tournage d’Obsession représente un véritable défi technique et artistique pour l'équipe. Le
-                        réalisateur privilégie notamment les plans-séquences, qui permettent aux acteurs de développer
-                        leurs performances sans interruption et rendent certaines scènes particulièrement inconfortables
-                        pour le spectateur. La photographie joue également un rôle important dans la création de
-                        l'ambiance horrifique. Plusieurs scènes se déroulent dans l'obscurité, nécessitant des
-                        techniques d'éclairage particulières et des effets de maquillage pratiques pour donner vie aux
-                        transformations de Nikki. Après les 20 jours de tournage, l'équipe se réunit de nouveau pour
-                        quelques journées supplémentaires de prises de vues afin d'améliorer certaines séquences,
-                        notamment l'ouverture du film. Ces ajustements permettent à Curry Barker de mieux raconter son
-                        histoire et de renforcer la tension tout au long du film.</p>
-                </div>
-                <img src="assets/image/ch_04/tournage_04.jpg">
-            </article>
-        </div>
-
-    </section>
-
-    <section class="chapitre" id="promotion">
-        <h2>test6</h2>
-        <div class="animation_bilboard">
-            <img class="ecriture_calme" src="assets/image/ecriture_calme.png" alt="calme">
-            <img class="ecriture_inquiet" src="assets/image/ecriture_inquiet.png" alt="inquiet">
-            <img class="ecriture_panique" src="assets/image/ecriture_panique.png" alt="panique">
-            <div class="description_promotion">
-                <p>Pour promouvoir la sortie du film Obsession, l'équipe marketing a créé des panneaux publicitaires
-                    simples
-                    avec des messages de Nikki et son numéro de téléphone.
-                </p>
-                <p>
-                    Au fil des jours, les messages devenaient de plus en plus nombreux et ils avaient l'air d'avoir été
-                    aggressivement, montrant la frustration et la colère de Nikki.
-                </p>
-                <p>
-                    Les personnes pouvaient également envoyer un texto au numéro affiché et recevoir des messages et des
-                    notes vocales de Nikki. Au départ, les messages avaient l'air innocents, mais ils devenaient de plus
-                    en
-                    plus inquiétants en nous montrant son obsession qu'on voit dans le film.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <section class="chapitre" id="accueil">
-        <h2>test7</h2>
-        <div class="animation_cinema">
-            <img class="ecran" src="assets/image/ecran.png" alt="Ecran">
-            <img class="corps" src="assets/image/nikki_corps.png" alt="Nikki_corps">
-            <img class="tete" src="assets/image/nikki_tete.png" alt="Nikki_tete">
-            <div class="description_accueil">
-                <p>
-                    Malgré son budget limité, Obsession a connu un succès monumental dès sa sortie. Le film a été très
-                    bien
-                    accueilli par le public et les critiques. Il a même reçu la note de 93% sur Rotten Tomatoes.
-                </p>
-            </div>
-            <img class="cinema" src="assets/image/cinema.png" alt="Cinema">
-            <img class="foule_loin" src="assets/image/foule_loin.png" alt="Foule loin">
-            <img class="foule_centre" src="assets/image/foule_centre.png" alt="Foule cente">
-            <img class="foule_proche" src="assets/image/foule_proche.png" alt="Foule proche">
-        </div>
-    </section>
-
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-    <script src="js/chapitres/ch-01.js" defer></script>
-    <script src="js/chapitres/ch-06.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js"></script>
