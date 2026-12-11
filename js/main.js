@@ -92,7 +92,7 @@ async function init() {
       }
     });
 
-
+//creation de la navigation
     createNavigation(chapters);
     console.log(chapters);
     
