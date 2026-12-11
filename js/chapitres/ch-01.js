@@ -2,13 +2,15 @@
 // Chapitre 3 : responsable, Prénom
 
 const MOVIE_URL = "https://imdb.iamidiotareyoutoo.com/justwatch?q=Obsession&L=en_IN";
-
+// Instauration API
 async function movieWatch() {
   const response = await fetch(MOVIE_URL);
+  // En cas d'erreur
   if (!response.ok) {
     throw new Error("Film introuvable (" + response.status + ")");
   }
   const data = await response.json();
+  // Permet d'aller chercher la donné
   const offers = data.description?.[3]?.offers;
 
   const platforms = Array.isArray(offers)
@@ -18,6 +20,7 @@ async function movieWatch() {
         .filter(Boolean)
     )].slice(0, 3)
     : [];
+    // En cas d'erreur
   if (!platforms.length) {
     throw new Error("Aucune offre de visionnement trouvée pour Obsession.");
   }
@@ -86,7 +89,7 @@ export function animate(section, chapter) {
       console.error("Impossible de charger les options de visionnement.", error);
       api.textContent = "Options de visionnement indisponibles.";
     });
-
+// Animation One Wish Willow avec une timeline
   const tl = gsap.timeline({
 scrollTrigger: { 
     trigger: ".animation_amelie",
@@ -130,7 +133,7 @@ gsap.from(".affiche", {
   duration:1,
   ease:"power3.out",
 });
-
+// Slide in de l'auto = change position avec un trigger
 gsap.fromTo(".description-car", {
     xPercent: 120,
 }, {
