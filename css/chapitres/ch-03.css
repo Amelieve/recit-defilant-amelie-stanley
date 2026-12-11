@@ -308,6 +308,9 @@
     max-width: none;
     object-fit: contain;
 }
+
+
+
 /* Permet le format mobile */
 @media (max-width:900px) {
     .production_intro {
