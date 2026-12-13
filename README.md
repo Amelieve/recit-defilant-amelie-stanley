@@ -10,7 +10,7 @@
 
 **Lien Beta** : https://Amelieve/.github.io/recit-defilant-amelie-stanley/
 
-## Crédits des médiasS
+## Crédits des médias
 
 | Média | Chapitre | Source | Auteur | Licence | Modifié? |
 |---|---|---|---|---|---|
