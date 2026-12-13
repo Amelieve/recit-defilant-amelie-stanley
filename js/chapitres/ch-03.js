@@ -4,7 +4,7 @@
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du chapitre sous le <h2> : le texte et le média.
 export function createMedia(chapter) {
-   return `
+    return `
      <h2>${chapter.title}</h2>
         <div class="production_cast">
             <div class="production_intro">
@@ -83,53 +83,55 @@ export function createMedia(chapter) {
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
-  // Vos animations ici : IntersectionObserver, GSAP...
-  // Cherchez vos éléments DANS la section :
-  // section.querySelector(".foret")
+    // Vos animations ici : IntersectionObserver, GSAP...
+    // Cherchez vos éléments DANS la section :
+    // section.querySelector(".foret")
+
+    // Animation image Michael
     gsap.fromTo(".production_person:first-child div, .production_person:first-child img", {
-  x: 220,
-}, {
-  x: 0,
-  ease: "none",
-  scrollTrigger: {
-    trigger: ".production_people",
-    start: "top 85%",
-    end: "bottom 25%",
-    scrub: 1,
-  },
-});
-
-gsap.fromTo(".production_person:last-child div, .production_person:last-child img", {
-  x: -220,
-}, {
-  x: 0,
-  ease: "none",
-  scrollTrigger: {
-    trigger: ".production_people",
-    start: "top 85%",
-    end: "bottom 25%",
-    scrub: 1,
-  },
-});
-
-gsap.fromTo(".vetement_transition img", {
-  x: 0,
-  xPercent: -100,
-  yPercent: -50,
-  rotation: 0,
-}, {
-  x: "100vw",
-  xPercent: 100,
-  yPercent: -50,
-  rotation: 0,
-  ease: "none",
-  scrollTrigger: {
-    trigger: ".vetement_transition",
-    start: "top bottom",
-    scrub: 1,
-    invalidateOnRefresh: true,
-  },
-});
+        x: 220,
+    }, {
+        x: 0,
+        ease: "none",
+        scrollTrigger: {
+            trigger: ".production_people",
+            start: "top 85%",
+            end: "bottom 25%",
+            scrub: 1,
+        },
+    });
+ // Animation image Inde
+    gsap.fromTo(".production_person:last-child div, .production_person:last-child img", {
+        x: -220,
+    }, {
+        x: 0,
+        ease: "none",
+        scrollTrigger: {
+            trigger: ".production_people",
+            start: "top 85%",
+            end: "bottom 25%",
+            scrub: 1,
+        },
+    });
+ // Animation slide vetement = change position
+    gsap.fromTo(".vetement_transition img", {
+        x: 0,
+        xPercent: -100,
+        yPercent: -50,
+        rotation: 0,
+    }, {
+        x: "100vw",
+        xPercent: 100,
+        yPercent: -50,
+        rotation: 0,
+        ease: "none",
+        scrollTrigger: {
+            trigger: ".vetement_transition",
+            start: "top bottom",
+            scrub: 1,
+            invalidateOnRefresh: true,
+        },
+    });
 }
 
 

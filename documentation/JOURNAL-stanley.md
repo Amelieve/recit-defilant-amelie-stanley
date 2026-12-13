@@ -93,3 +93,9 @@ Faire les versions finales des animations et organiser le texte.
 Je n'en ai pas encore utilisé.
 
 **Brainstorm FigJam** :https://www.figma.com/board/bOYznR2eTK2fwSUVa2fyE9/Untitled?node-id=0-1&t=05kNhzqu46mebsUT-1
+
+## QA croisée (QA que j'ai fait du récit d'une autre équipe)
+
+- Dépôt testé (Dépot GitHub du récit de l'autre équipe) : [https://github.com/...](https://cherriraspberri.github.io/recit_defilant_laliberte_sirois-tanguay/)
+- Récit testé (Site web live du récit de l'autre équipe) : [https://....github.io/...](https://github.com/CherriRaspberri/recit_defilant_laliberte_sirois-tanguay)
+- Mon rapport de tests croisés : [(le lien de l'issue « Rapport de tests : Prénom »)](https://github.com/CherriRaspberri/recit_defilant_laliberte_sirois-tanguay/issues)

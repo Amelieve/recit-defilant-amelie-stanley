@@ -47,7 +47,7 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Composant Vue : Barre de progression | Amélie | Création |
 | Composant Vue : Navigation des chapitres | Stanley | Création |
 | *Fetch* externe et dataviz | Amélie | Intégration |
-| Chargement des chapitres (JSON) | Stanley | Création et intégration |
+| Chargement des chapitres (JSON) | Amélie | Création et intégration |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | Création |
 | Extension GSAP : ScrambleText : Décodage , chapitre 6 | Stanley | Effet de surprise pour révéler |
 
