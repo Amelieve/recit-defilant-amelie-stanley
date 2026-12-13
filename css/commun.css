@@ -45,6 +45,7 @@ h2 {
   display: none;
 }
 
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation: none !important;
