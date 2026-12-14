@@ -19,8 +19,30 @@
 
 .description_promotion {
     position: absolute;
-    margin-left: 25%;
-    width: 50vw;
+    margin-left: 5%;
+    margin-bottom: 20%;
+    align-self: center;
+    width: 25vw;
+    justify-content: center;
+    align-self: center;
+    color: white;
+}
+.description_promotion_02 {
+    position: absolute;
+    margin-left: 65%;
+    margin-bottom: 15%;
+    align-self: center;
+    width: 30vw;
+    justify-content: center;
+    align-self: center;
+    color: white;
+}
+.description_promotion_03 {
+    position: absolute;
+    margin-left: 50%;
+    margin-top: 30%;
+    align-self: center;
+    width: 35vw;
     justify-content: center;
     align-self: center;
     color: white;
@@ -28,9 +50,37 @@
 
 @media (max-width: 900px) {
     .animation_bilboard img {
-    position: absolute;
-    width: 100%;
-    height: 25vh;
-    bottom: 40%;
+        position: absolute;
+        width: 100%;
+        height: 30vh;
+        bottom: 40%;
     }
+    .description_promotion {
+        position: absolute;
+        
+        margin-left: 5%;
+        margin-top: 35%;
+        width: 80vw;
+        justify-content: center;
+        align-self: flex-start;
+        color: white;
+    }
+    .description_promotion_02 {
+        position: absolute;
+        margin-left: 0;
+        margin-top: 90%;
+        align-self: center;
+        width: 80vw;
+        height: 20vh;
+        justify-content: center;
+        color: white;
+    }
+    .description_promotion_03 {
+        position: absolute;
+        margin-left: 5%;
+        align-self: flex-end;
+        width: 80vw;
+        justify-content: center;
+        color: white;
+}
 }

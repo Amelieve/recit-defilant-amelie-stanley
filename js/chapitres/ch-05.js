@@ -15,6 +15,12 @@ export function createMedia(chapter) {
             <div class="description_promotion">
                 <p>"${chapter.texte_description}"</p>
             </div>
+            <div class="description_promotion_02">
+                <p>"${chapter.texte_description_02}"</p>
+            </div>
+            <div class="description_promotion_03">
+                <p>"${chapter.texte_description_03}"</p>
+            </div>
         </div>
   `;
 }
@@ -35,17 +41,44 @@ scrollTrigger: {
   },
 })
 
+bilboard.fromTo(".description_promotion", {
+    rotation: -15,
+    translateY: -15,
+    opacity: 0,
+}, {
+    rotation: 0,
+    translateY: 0,
+    opacity: 1,
+});
 bilboard.fromTo(".ecriture_inquiet", {
     opacity: 0,
 }, {
     opacity: 1,
     ease: "none",
-})
+});
+bilboard.fromTo(".description_promotion_02", {
+    rotation: 15,
+    translateY: 15,
+    opacity: 0,
+}, {
+    rotation: 0,
+    translateY: 0,
+    opacity: 1,
+});
+bilboard.fromTo(".description_promotion_03", {
+    rotation: 15,
+    translateY: 15,
+    opacity: 0,
+}, {
+    rotation: 0,
+    translateY: 0,
+    opacity: 1,
+});
 bilboard.fromTo(".ecriture_panique", {
     opacity: 0,
 }, {
     opacity: 1,
     ease: "none",
-})
+});
 }
 

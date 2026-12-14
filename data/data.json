@@ -20,7 +20,8 @@
     "texte_01": "Obsession a été un succès monumental, mais d’où est venu l’idée?",
     "image_tele_simpsons": "assets/image/ch_02/tele-simpsons.webp",
     "tele_noir": "assets/image/ch_02/tele_noir.png",
-    "texte_description": "Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des Simpsons qu'il a trouvé son inspiration. Dans cet épisode, on voit Homer acheter une patte de singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de l'obsession en remplaçant la patte de singe par le One Wish Willow." ,
+    "texte_description": "Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des Simpsons qu'il a trouvé son inspiration." ,
+    "texte_description_02": "Dans cet épisode, on voit Homer acheter une patte de singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de l'obsession en remplaçant la patte de singe par le One Wish Willow." ,
     "tele": "assets/image/ch_02/frame-tele.webp"
   },
 
@@ -66,7 +67,9 @@
     "ecriture_calme":"assets/image/ch_05/ecriture_calme.png", 
     "ecriture_inquiet":"assets/image/ch_05/ecriture_inquiet.png", 
     "ecriture_panique":"assets/image/ch_05/ecriture_panique.png", 
-     "texte_description":"Pour promouvoir la sortie du film Obsession, l'équipe marketing a créé des panneaux publicitaires simples avec des messages de Nikki et son numéro de téléphone. Au fil des jours, les messages devenaient de plus en plus nombreux et ils avaient l'air d'avoir été aggressivement, montrant la frustration et la colère de Nikki. Les personnes pouvaient également envoyer un texto au numéro affiché et recevoir des messages et des notes vocales de Nikki. Au départ, les messages avaient l'air innocents, mais ils devenaient de plus en plus inquiétants en nous montrant son obsession qu'on voit dans le film."
+     "texte_description":"Pour promouvoir la sortie du film Obsession, l'équipe marketing a créé des panneaux publicitaires simples avec des messages de Nikki et son numéro de téléphone.",
+     "texte_description_02":"Au fil des jours, les messages devenaient de plus en plus nombreux et ils avaient l'air d'avoir été aggressivement, montrant la frustration et la colère de Nikki. Les personnes pouvaient également envoyer un texto au numéro affiché et recevoir des messages et des notes vocales de Nikki.",
+     "texte_description_03":"Les personnes pouvaient également envoyer un texto au numéro affiché et recevoir des messages et des notes vocales de Nikki. Au départ, les messages avaient l'air innocents, mais ils devenaient de plus en plus inquiétants en nous montrant son obsession qu'on voit dans le film."
   },
 
   {

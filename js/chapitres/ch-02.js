@@ -18,6 +18,9 @@ export function createMedia(chapter) {
                 <div class="description_simpsons">
                     <p>${chapter.texte_description}</p>
                 </div>
+                <div class="description_simpsons_02">
+                    <p>${chapter.texte_description_02}</p>
+                </div>
                 <img class="television" src="${chapter.tele}" alt="Télévision">
             </div>
   `;
@@ -44,5 +47,23 @@ tele.fromTo(".ecran_noir", {
     opacity: 0,
     duration: 1,
     ease: "linear",
-})
+});
+tele.fromTo(".description_simpsons", {
+    rotation: -15,
+    translateY: -15,
+    opacity: 0,
+}, {
+    rotation: 0,
+    translateY: 0,
+    opacity: 1,
+});
+tele.fromTo(".description_simpsons_02", {
+    rotation: 15,
+    translateY: 15,
+    opacity: 0,
+}, {
+    rotation: 0,
+    translateY: 0,
+    opacity: 1,
+});
 }
