@@ -31,7 +31,6 @@ scrollTrigger: {
         start: "top top",
         end: "+=200%",
         pin: true,
-        markers: true,
         scrub: 1,
   },
 })
