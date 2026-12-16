@@ -30,6 +30,48 @@
     margin: 0 auto;
     padding: 80px 22px;
 }
+
+
+.tournage_layout {
+    display: grid;
+    grid-template-columns: minmax(220px, 0.28fr) minmax(0, 1fr);
+    align-items: start;
+    margin: 0 auto;
+}
+
+.tournage_content {
+    min-width: 0;
+    padding: 80px 22px;
+}
+
+.tournage_rail {
+    position: relative;
+    height: 100%;
+}
+
+.tournage_rail_photos {
+    display: grid;
+    gap: 24px;
+}
+
+.tournage_strip_camera {
+    position: sticky;
+    top: 25px;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.tournage_strip {
+    display:block;
+    width:100%;
+    height: auto;
+    opacity: 0;
+}
+
 /* Même CSS que ch-03.css */
 .tournage_histoire {
     display: grid;
@@ -67,6 +109,7 @@
     height:100%;
     object-fit: cover;
 }
+
 /* Permet le format mobile */
 @media (max-width:900px) {
     .tournage_hero {
