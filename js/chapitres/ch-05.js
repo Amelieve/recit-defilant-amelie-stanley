@@ -37,6 +37,7 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 
+// constante pour les animations du bilboard
 const bilboard = gsap.timeline({
 scrollTrigger: {
         trigger: ".animation_bilboard",
@@ -47,6 +48,7 @@ scrollTrigger: {
   },
 });
 
+// animation du texte
 bilboard.fromTo(".description_promotion", {
     rotation: -15,
     x: -200,
@@ -57,14 +59,16 @@ bilboard.fromTo(".description_promotion", {
     x: 0,
     translateY: 0,
     opacity: 1,
-});
-bilboard.fromTo(".ecriture_inquiet", {
+})
+// animation du l'ecrtiture du bilboard
+.fromTo(".ecriture_inquiet", {
     opacity: 0,
 }, {
     opacity: 1,
     ease: "none",
-});
-bilboard.fromTo(".description_promotion_02", {
+})
+// animation du texte
+.fromTo(".description_promotion_02", {
     rotation: 15,
     x: 200,
     translateY: 15,
@@ -74,8 +78,9 @@ bilboard.fromTo(".description_promotion_02", {
     x: 0,
     translateY: 0,
     opacity: 1,
-});
-bilboard.fromTo(".ecriture_panique", {
+})
+// animation du l'ecrtiture du bilboard
+.fromTo(".ecriture_panique", {
     opacity: 0,
 }, {
     opacity: 1,

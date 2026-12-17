@@ -18,19 +18,19 @@ export function createMedia(chapter) {
             <img class="calque foule_loin loin" src="${chapter.foule_loin}" alt="Foule loin">
             <img class="calque foule_centre centre" src="${chapter.foule_centre}" alt="Foule cente">
             <img class="calque foule_proche proche" src="${chapter.foule_proche}" alt="Foule proche">
+        </div>
+        <div class="rotten_tomato">
+            <div class="description_accueil_02">
+                <p>
+                    ${chapter.texte_description_02}
+                    <span id="text_scramble">93%!</span>
+                </p>
             </div>
-            <div class="rotten_tomato">
-                <div class="description_accueil_02">
-                    <p>
-                       ${chapter.texte_description_02}
-                       <span id="text_scramble">93%!</span>
-                    </p>
-                    </div>
-                    <div class="tomate">
-                        <img class="tomate_image" src="${chapter.tomate}" alt="tomate">
-                    </div>
-            </div>
-            `;
+            <div class="tomate">
+                <img class="tomate_image" src="${chapter.tomate}" alt="tomate">
+                </div>
+        </div>
+        `;
 }
 
 // Appelée par main.js, une fois tout le HTML dans la page.

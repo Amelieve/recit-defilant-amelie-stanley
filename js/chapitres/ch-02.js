@@ -35,6 +35,8 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
+
+// constante pour l'animation du titre avant la télé
 const intro = gsap.timeline({
     scrollTrigger: {
         trigger: "#simpsons",
@@ -44,6 +46,7 @@ const intro = gsap.timeline({
     },
 });
 
+// animation du titre avant la télé
 intro.fromTo(".intro_simpsons", {
     y: 600,
     opacity: 0,
@@ -53,6 +56,7 @@ intro.fromTo(".intro_simpsons", {
     duration: 0.2,
 });
 
+// constante pour les animations de la télé
 const tele = gsap.timeline({
 scrollTrigger: { 
     trigger: ".animation_simpsons",
@@ -63,6 +67,7 @@ scrollTrigger: {
   },
 });
 
+// animation de l'écran noir qui disaparait
 tele.fromTo(".ecran_noir", {
     opacity: 1,
 }, {
@@ -71,6 +76,7 @@ tele.fromTo(".ecran_noir", {
     ease: "linear",
 });
 
+// animation du texte
 tele.fromTo(".description_simpsons", {
     rotation: -15,
     translateY: -15,
@@ -91,6 +97,7 @@ tele.fromTo(".description_simpsons_02", {
     opacity: 1,
 });
 
+// animation de l'image qui arrive dans la télé
 tele.fromTo(".patte", {
     x: -500,
 }, {

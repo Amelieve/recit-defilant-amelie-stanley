@@ -1,3 +1,4 @@
+/* configuration de la div de la salle de cinema  */
 .animation_cinema {
     position: relative;
     display: flex;
@@ -7,6 +8,7 @@
     background-color: #51000A;
 }
 
+/* images de la scene cinema */
 .animation_cinema img {
     position: absolute;
     top: 0;
@@ -16,6 +18,7 @@
     object-fit: fill;
 }
 
+/* configuration et placement des textes scene cinema */
 .description_accueil {
     position: absolute;
     margin-left: 35%;
@@ -44,6 +47,7 @@
     z-index: 1;
 }
 
+/* configuration de la div qui parle de rotten tomatoes  */
 .rotten_tomato {
   padding-top: 50vh;
   width: 100vw;
@@ -54,11 +58,13 @@
     url(../../assets/image/ch_06/freaky_nikki.webp) center / cover no-repeat;
 }
 
+/* image rotten tomatoes */
 .tomate_image {
   width: 20vw;
   margin-left: 40vw;
 }
 
+/* animation paralaxe de la foule avec le cinema */
 @keyframes loin {
   from {
     transform: translateY(60vh);
@@ -101,25 +107,27 @@
   animation-name: proche;
 }
 
+/* version mobile */
 @media (max-width: 900px) {
+  /* configuration de la div de la salle de cinema  */
   .animation_cinema {
     position: relative;
     display: flex;
     width: 100vw;
     min-height: 50vh;
     overflow: clip;
-}
-
-.animation_cinema img {
+  }
+  /* images de la scene cinema */
+  .animation_cinema img {
     position: absolute;
     top: 0;
     left: 0;
     width: 100vw;
     height: 35vh;
     object-fit: fill;
-}
-
-.description_accueil {
+  }
+  /* configuration et placement des textes scene cinema */
+  .description_accueil {
     position: absolute;
     margin-left: 25%;
     bottom: 0%;
@@ -128,9 +136,9 @@
     align-self: center;
     color: white;
     z-index: 1;
-}
+  }
 
-.description_accueil_02 {
+  .description_accueil_02 {
     margin-left: 12vw;
     width: 70vw;
     font-size: 3vh;
@@ -141,11 +149,12 @@
     background-color: #000000AA;
     border-color: white;
     z-index: 1;
-}
+  }
 
-.tomate_image {
-  width: 50vw;
-  margin-left: 30vw;
-}
+  /* image rotten tomatoes */
+  .tomate_image {
+    width: 50vw;
+    margin-left: 30vw;
+  }
 
 }

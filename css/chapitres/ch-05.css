@@ -1,7 +1,9 @@
+/* donner une couleure uni a l'arriere plan de la scene */
 #Promotion {
     background-color: #A61022;
 }
 
+/* configuration de la div de la scene du bilboard*/
 .animation_bilboard {
     position: relative;
     display: flex;
@@ -10,12 +12,14 @@
     overflow: hidden;
 }
 
+/* images de la scene du bilboard */
 .animation_bilboard img {
     position: absolute;
     width: 100%;
     height: 100vh;
 }
 
+/* configuration et placement des textes scene bilboard */
 .description_promotion {
     position: absolute;
     margin-left: 10%;
@@ -46,12 +50,14 @@
     border-color: white;
 }
 
+/* configuration de la div qui parle des appels  */
 .telephone {
     display: flex;
     width: 100vw;
     height: 70vh;
 }
 
+/* configuration et placement du texte pour les appels */
 .description_promotion_03 {
     margin-left: 10vw;
     align-self: center;
@@ -66,10 +72,9 @@
     border-color: white;
 }
 
+/* image de Nikki  */
 .nikki_sang img {
     margin-left: 5vw;
-}
-.nikki_sang img {
     width: 40vw;
     height: 50vh;
     object-fit: cover;
@@ -78,16 +83,19 @@
     border-width: 5px;
 }
 
+/* version mobile */
 @media (max-width: 900px) {
+    /* configuration de la div de la scene du bilboard*/
     .animation_bilboard {
         width: 100vw;
     }
-
+    /* images de la scene du bilboard */
     .animation_bilboard img {
         position: absolute;
         height: 30vh;
         bottom: 40%;
     }
+    /* configuration et placement des textes scene bilboard */
     .description_promotion {
         position: absolute;
         margin-left: 10vw;
@@ -109,6 +117,8 @@
         justify-content: center;
         color: white;
     }
+
+    /* configuration et placement du texte pour les appels */
     .description_promotion_03 {
         position: relative;
         margin-bottom: 20vh;
@@ -117,5 +127,5 @@
         width: 80vw;
         justify-content: center;
         color: white;
-}
+    }
 }
