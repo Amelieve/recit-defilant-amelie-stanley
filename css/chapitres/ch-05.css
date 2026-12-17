@@ -90,8 +90,8 @@
     }
     .description_promotion {
         position: absolute;
-        margin-left: 0;
-        margin-top: 35%;
+        margin-left: 10vw;
+        margin-top: 10vh;
         font-size: 2vh;
         width: 72vw;
         height: 15vh;
@@ -100,20 +100,20 @@
     }
     .description_promotion_02 {
         position: absolute;
-        margin-left: 0;
-        margin-top: 100%;
+        margin-left: 10vw;
+        margin-top: 60vh;
         font-size: 2vh;
         align-self: flex-start;
         width: 72vw;
-        height: 20vh;
+        height: 15vh;
         justify-content: center;
         color: white;
     }
     .description_promotion_03 {
         position: relative;
-        margin-left: 5%;
+        margin-bottom: 20vh;
         font-size: 2vh;
-        align-self: flex-end;
+        align-self: center;
         width: 80vw;
         justify-content: center;
         color: white;
