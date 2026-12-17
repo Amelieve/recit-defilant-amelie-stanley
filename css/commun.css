@@ -46,12 +46,8 @@ h2 {
 }
 
 @media (max-width: 900px) {
-  
-  html,
-  body {
-    height: 100%;
-    overflow-y: auto;
-    overflow-x: hidden;
+  html {
+    overflow-x: clip;
   }
 
 
