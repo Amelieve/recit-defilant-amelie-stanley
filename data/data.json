@@ -83,12 +83,12 @@
     "ecran":"assets/image/ch_06/ecran.png",
     "nikki_corp":"assets/image/ch_06/nikki_corps.png",
     "nikki_tete":"assets/image/ch_06/nikki_tete.png",
-    "texte_description":"Malgré son budget limité, Obsession a connu un succès monumental dès sa sortie. Le film a été très bien accueilli par le public et les critiques.",
+    "texte_description":"Malgré son budget limité, Obsession a connu un succès monumental dès sa sortie.",
     "cinema":"assets/image/ch_06/cinema.png",
     "foule_loin":"assets/image/ch_06/foule_loin.png",
     "foule_centre":"assets/image/ch_06/foule_centre.png",
     "foule_proche":"assets/image/ch_06/foule_proche.png",
-    "texte_description_02":"Le film a été très bien accueilli par le public et les critiques. La note qu'il a reçu la note de",
+    "texte_description_02":"Le film a été très bien accueilli par le public et les critiques. La note qu'il a reçu est de",
     "tomate":"assets/image/ch_06/rotten_tomatoes.png"
   }
 
