@@ -10,7 +10,7 @@
 
 **Lien Beta** : https://Amelieve/.github.io/recit-defilant-amelie-stanley/
 
-## Crédits des médiasS
+## Crédits des médias
 
 | Média | Chapitre | Source | Auteur | Licence | Modifié? |
 |---|---|---|---|---|---|
@@ -32,3 +32,4 @@
 | `tournage_03 tournage_03_ferme` | 4 | [FilmMakers Academy](https://www.filmmakersacademy.com/blog-the-look-of-obsession/) | Indéfinie | Trouvé et publié par FilmMakers Academy | Non |
 | `maquillage_02` | 3 | [FilmMakers Academy](https://www.filmmakersacademy.com/blog-the-look-of-obsession/) | Indéfinie | Trouvé et publié par FilmMakers Academy | Non |
 | `clothing_rack` | 3 | [ChatGPT](https://www.filmmakersacademy.com/blog-the-look-of-obsession/) | Indéfinie | Indféfinie | Non |
+| `tournage_02 tournage_04` | 4 | [Bloody Disgusting](https://bloody-disgusting.com/movie/3952963/freaky-nikkis-terrifying-look-in-obsession-was-a-practical-effect-inspired-by-a-tiktok-trend/) | Indéfinie | Indféfinie | Non |
