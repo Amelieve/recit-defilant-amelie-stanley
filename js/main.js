@@ -30,8 +30,9 @@ async function movieWatch() {
 import { createNavigation } from "./navigation.js";
 window.progress = createProgressBar();
 
-
 gsap.registerPlugin(ScrollTrigger);
+
+gsap.registerPlugin(ScrambleTextPlugin);
 
 const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 

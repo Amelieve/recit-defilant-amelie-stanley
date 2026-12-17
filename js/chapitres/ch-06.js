@@ -23,6 +23,7 @@ export function createMedia(chapter) {
                 <div class="description_accueil_02">
                     <p>
                        ${chapter.texte_description_02}
+                       <span id="text_scramble">93%!</span>
                     </p>
                     </div>
                     <div class="tomate">
@@ -43,7 +44,7 @@ export function animate(section, chapter) {
           trigger: ".animation_cinema",
           start: "top top",
         },
-    })
+    });
 
     const tomato = gsap.timeline({
   scrollTrigger: {
@@ -52,6 +53,14 @@ export function animate(section, chapter) {
       end: "0",
         scrub: 1,
     },
+  });
+
+  const pourcentage = gsap.timeline({
+    id: "text_scramble",
+    defaults: {ease: "linear"},
+    scrollTrigger: {
+        trigger: ".rotten_tomato"
+    }
   })
 
   tomato.fromTo(".description_accueil_02", {
@@ -83,6 +92,11 @@ gsap.fromTo(".tomate", {
     yoyo: true,
     repeatDelay: 0,
 });
+
+pourcentage.from("#text_scramble", {
+    scrambleText: { text: "93%", chars: "0123456789"},
+    duration: 2
+})
 
   foule.fromTo(".foule_loin", {
     rotation: 2,
