@@ -11,10 +11,13 @@ export function createMedia(chapter) {
 
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
-      <h3>"${chapter.texte_01}"</h3>
+      <h3 class="intro_simpsons">${chapter.texte_01}</h3>
             <div class="animation_simpsons">
                 <img class="simpsons" src="${chapter.image_tele_simpsons}" alt="Ecran_simpsons">
                 <img class="ecran_noir" src="${chapter.tele_noir}" alt="Ecran_noir">
+                <div class="patte">
+                    <img class="patte_simpsons" src="${chapter.patte_simpsons}" alt="Patte">
+                </div>
                 <div class="description_simpsons">
                     <p>${chapter.texte_description}</p>
                 </div>
@@ -32,6 +35,23 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
+const intro = gsap.timeline({
+    scrollTrigger: {
+        trigger: "#simpsons",
+        start: "top top",
+        end: "+=5%",
+        skrub: true,
+    },
+});
+
+intro.fromTo(".intro_simpsons", {
+    y: 600,
+    opacity: 0,
+}, {
+    y: 0,
+    opacity: 1,
+    duration: 0.2,
+});
 const tele = gsap.timeline({
 scrollTrigger: { 
     trigger: ".animation_simpsons",
@@ -40,13 +60,6 @@ scrollTrigger: {
     pin: true,
     scrub: 1,
   },
-});
-tele.fromTo(".ecran_noir", {
-    opacity: 1,
-}, {
-    opacity: 0,
-    duration: 1,
-    ease: "linear",
 });
 tele.fromTo(".description_simpsons", {
     rotation: -15,
@@ -57,6 +70,14 @@ tele.fromTo(".description_simpsons", {
     translateY: 0,
     opacity: 1,
 });
+tele.fromTo(".ecran_noir", {
+    opacity: 1,
+}, {
+    opacity: 0.4,
+    duration: 1,
+    ease: "linear",
+});
+
 tele.fromTo(".description_simpsons_02", {
     rotation: 15,
     translateY: 15,
@@ -65,5 +86,13 @@ tele.fromTo(".description_simpsons_02", {
     rotation: 0,
     translateY: 0,
     opacity: 1,
+});
+
+tele.fromTo(".patte", {
+    x: -500,
+}, {
+    x: 0,
+    duration: 1,
+    ease: "linear",
 });
 }

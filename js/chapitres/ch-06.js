@@ -11,15 +11,25 @@ export function createMedia(chapter) {
             <img class="calque tete loin" src="${chapter.nikki_tete}" alt="Nikki_tete">
             <div class="calque description_accueil">
                 <p>
-                   "${chapter.texte_description}"
+                   ${chapter.texte_description}
                 </p>
             </div>
             <img class="calque cinema proche" src="${chapter.cinema}" alt="Cinema">
             <img class="calque foule_loin loin" src="${chapter.foule_loin}" alt="Foule loin">
             <img class="calque foule_centre centre" src="${chapter.foule_centre}" alt="Foule cente">
             <img class="calque foule_proche proche" src="${chapter.foule_proche}" alt="Foule proche">
-        </div>
-  `;
+            </div>
+            <div class="rotten_tomato">
+                <div class="description_accueil_02">
+                    <p>
+                       ${chapter.texte_description_02}
+                    </p>
+                    </div>
+                    <div class="tomate">
+                        <img class="tomate_image" src="${chapter.tomate}" alt="tomate">
+                    </div>
+            </div>
+            `;
 }
 
 // Appelée par main.js, une fois tout le HTML dans la page.
@@ -29,12 +39,51 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
   const foule = gsap.timeline({
-scrollTrigger: {
-    trigger: ".animation_cinema",
-    start: "top top",
-  },
-})
-  
+      scrollTrigger: {
+          trigger: ".animation_cinema",
+          start: "top top",
+        },
+    })
+
+    const tomato = gsap.timeline({
+  scrollTrigger: {
+      trigger: ".rotten_tomato",
+      start: "top top",
+      end: "0",
+        scrub: 1,
+    },
+  })
+
+  tomato.fromTo(".description_accueil_02", {
+    y: 600,
+    opacity: 0,
+}, {
+    y: -20,
+    opacity: 1,
+    duration: 0.2,
+  })
+.fromTo(".tomate", {
+    y: 600,
+    scale: 2,
+    opacity: 0,
+  }, {
+    y: 0,
+    scale: 1,
+    opacity: 1,
+    duration: 0.6,
+  });
+gsap.fromTo(".tomate", {
+    scale: 1,
+    rotation: -2,
+}, {
+    scale: 1.3,
+    rotation: 2,
+    duration: 1,
+    repeat: -1,
+    yoyo: true,
+    repeatDelay: 0,
+});
+
   foule.fromTo(".foule_loin", {
     rotation: 2,
 }, {
