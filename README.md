@@ -33,3 +33,16 @@
 | `maquillage_02` | 3 | [FilmMakers Academy](https://www.filmmakersacademy.com/blog-the-look-of-obsession/) | Indéfinie | Trouvé et publié par FilmMakers Academy | Non |
 | `clothing_rack` | 3 | [ChatGPT](https://www.filmmakersacademy.com/blog-the-look-of-obsession/) | Indéfinie | Indféfinie | Non |
 | `tournage_02 tournage_04` | 4 | [Bloody Disgusting](https://bloody-disgusting.com/movie/3952963/freaky-nikkis-terrifying-look-in-obsession-was-a-practical-effect-inspired-by-a-tiktok-trend/) | Indéfinie | Indféfinie | Non |
+
+## Où trouver quoi
+
+| Élément | Chapitre | Fichier et ligne | Qui |
+|---|---|---|---|
+| La dataviz et l'appel à l'API | | | Amélie |
+| L'extension GSAP | chapitre 6 | ch-06.js ligne 104 | Stanley |
+| Le moment surprenant | | | |
+| Le navigateur de chapitres (Vue) | - | main.js ligne 80-99 | Stanley |
+| La barre de progression (Vue) | - | main.js | Amélie |
+| Le panneau de l'équipe (Vue, équipe de 3) | | | |
+| Le média animable de chacun | |  | |
+| Le mouvement réduit | | | Amélie |
