@@ -161,8 +161,8 @@ body {
 /* Permet le format mobile */
 @media (max-width: 900px) {
     .animation_amelie img {
-        max-width: 90w;
-        max-height: 75vh;
+        max-width: 70w;
+        max-height: 55vh;
         object-fit: contain;
     }
 
@@ -172,15 +172,17 @@ body {
 
     .animation_amelie .wish01,
     .animation_amelie .wish02 {
-        width: 70vw;
+        width: 50vw;
     }
 
     .animation_amelie .wish01 {
-        left: 35%;
+        left: 25%;
+        top:56%;
     }
 
     .animation_amelie .wish02 {
         left: 65%;
+        top: 45%;
     }
 
     .texte_realisateur p{
