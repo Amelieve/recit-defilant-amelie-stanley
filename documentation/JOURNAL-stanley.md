@@ -92,6 +92,25 @@ Faire les versions finales des animations et organiser le texte.
 5. Si j'ai utilisé l'IA comme source pour un média : pourquoi, et qu'est-ce que ça m'a appris?
 Je n'en ai pas encore utilisé.
 
+
+## Bilan final
+
+1. Mon plus grand défi dans ce projet, et comment je l'ai surmonté.
+
+   Mon plus grand défi dans ce projet était réussir à réparer la navigation quand elle ne fonctionnait plus. Je l'ai surmonté en lisant attentivement mon code ligne par ligne et j'ai remarqué que dans mon html j'avais écrit "titre" à la place de "title".
+   
+2. Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code), et pourquoi.
+
+   Ma plus grande fierté personnelle c'est le texte scramble, parce que j'ai commencé a le faire très tard et j'avais peur de devoir prendre plusieurs heures pour comprendre comment l'utiliser, mais j'ai réussi très rapidement.
+ 
+3. Notre collaboration : une chose qui a bien marché en équipe, et une chose que je ferais autrement.
+
+   Dans notre équipe on communicait très bien, on se disait sans problème les choses et on arrivait à bien se répartir les tâches, par contre la prochaine fois je m'investirais plus tôt dans le projet pour m'assurer que ma coéquipière n'a pas a subir une charge de travail plus grande que la mienne au départ.
+   
+4. Ce que j'ai appris dans ce projet et que je vais réutiliser.
+
+J'ai appris comment utiliser json de façon efficace pour afficher se que je veux sur un site et je vais certainement le réutiliser.
+
 **Brainstorm FigJam** :https://www.figma.com/board/bOYznR2eTK2fwSUVa2fyE9/Untitled?node-id=0-1&t=05kNhzqu46mebsUT-1
 
 ## QA croisée (QA que j'ai fait du récit d'une autre équipe)
