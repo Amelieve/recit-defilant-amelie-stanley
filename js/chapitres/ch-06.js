@@ -79,7 +79,7 @@ export function animate(section, chapter) {
     y: 0,
     scale: 1,
     opacity: 1,
-    duration: 0.6,
+    duration: 1,
   });
 gsap.fromTo(".tomate", {
     scale: 1,
