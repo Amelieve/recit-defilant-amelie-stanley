@@ -39,38 +39,43 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
-  const foule = gsap.timeline({
-      scrollTrigger: {
-          trigger: ".animation_cinema",
-          start: "top top",
+
+// constante pour les animations de la foule et l'animation de Nikki
+const foule = gsap.timeline({
+    scrollTrigger: {
+        trigger: ".animation_cinema",
+        start: "top top",
         },
     });
 
-    const tomato = gsap.timeline({
-  scrollTrigger: {
-      trigger: ".rotten_tomato",
-      start: "top top",
-      end: "0",
-        scrub: 1,
-    },
-  });
+// constante pour les animation de la tomate
+const tomato = gsap.timeline({
+    scrollTrigger: {
+        trigger: ".rotten_tomato",
+        start: "top top",
+        end: "0",
+         scrub: 1,
+        },
+    });
 
-  const pourcentage = gsap.timeline({
+// constante pour l'animation du gsap text scramble
+const pourcentage = gsap.timeline({
     id: "text_scramble",
     defaults: {ease: "linear"},
     scrollTrigger: {
         trigger: ".rotten_tomato"
-    }
-  })
+        },
+    });
 
-  tomato.fromTo(".description_accueil_02", {
+// animation du texte et de la tomate qui arrivent dans l'écran
+tomato.fromTo(".description_accueil_02", {
     y: 600,
     opacity: 0,
 }, {
     y: -20,
     opacity: 1,
     duration: 0.2,
-  })
+})
 .fromTo(".tomate", {
     y: 600,
     scale: 2,
@@ -81,6 +86,8 @@ export function animate(section, chapter) {
     opacity: 1,
     duration: 1,
   });
+
+// idle animation de la tomate qui bouge
 gsap.fromTo(".tomate", {
     scale: 1,
     rotation: -2,
@@ -93,12 +100,14 @@ gsap.fromTo(".tomate", {
     repeatDelay: 0,
 });
 
+// animation gsap text scramble
 pourcentage.from("#text_scramble", {
     scrambleText: { text: "93%", chars: "0123456789"},
     duration: 2
 })
 
-  foule.fromTo(".foule_loin", {
+//animation de la foule
+foule.fromTo(".foule_loin", {
     rotation: 2,
 }, {
     rotation: -2,
@@ -128,6 +137,8 @@ pourcentage.from("#text_scramble", {
     yoyo: true,
     repeatDelay: 0,
 }, "<")
+
+//animation de Nikki
 .fromTo(".tete", {
     rotation: 3,
 }, {
@@ -148,7 +159,6 @@ pourcentage.from("#text_scramble", {
     yoyo: true,
     repeatDelay: 0.3,
 }, "<");
-
 
 }
 
