@@ -46,7 +46,8 @@ h2 {
 }
 
 @media (max-width: 900px) {
-  html {
+
+  #recit {
     overflow-x: clip;
   }
 
