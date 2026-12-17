@@ -28,7 +28,7 @@
 
   {
     "id": "Production",
-    "title":"Production", 
+    "title":"De zéro", 
     "acteur":"Les visages du projet",
     "image_michael":"assets/image/ch_03/michael_photo.png",
     "nom_michael":"Michael Johnston", 
@@ -52,7 +52,7 @@
 
   {
     "id": "Tournage",
-    "title":"Tournage",
+    "title":"Créativité",
     "tournage_03":"assets/image/ch_04/tournage-03.webp",
     "tournage_03_ferme":"assets/image/ch_04/tournage-03-ferme.jpg",
     "coulisse":"Dans les coulisses",
@@ -67,7 +67,7 @@
 
   {
     "id": "Promotion",
-    "title":"Promotion",
+    "title":"724-876-9554",
     "ecriture_calme":"assets/image/ch_05/ecriture_calme.png", 
     "ecriture_inquiet":"assets/image/ch_05/ecriture_inquiet.png", 
     "ecriture_panique":"assets/image/ch_05/ecriture_panique.png", 
@@ -79,7 +79,7 @@
 
   {
     "id": "Accueil",
-    "title":"Accueil",
+    "title":"93%",
     "ecran":"assets/image/ch_06/ecran.png",
     "nikki_corp":"assets/image/ch_06/nikki_corps.png",
     "nikki_tete":"assets/image/ch_06/nikki_tete.png",
