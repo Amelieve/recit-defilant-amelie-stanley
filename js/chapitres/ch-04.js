@@ -64,7 +64,7 @@ export function animate(section, chapter) {
         scrub: 1,
     }
 });
-
+  // Fait apparaitre les images avec un scrolltrigger
   gsap.fromTo(section.querySelector(".strip_01"), {
     opacity: 0,
     y: 50,
@@ -73,7 +73,7 @@ export function animate(section, chapter) {
     y: 0,
     ease: "none",
     scrollTrigger: {
-      trigger: section.querySelectorAll(".tournage_histoire")[0],
+      trigger: section.querySelectorAll(".tournage_histoire"),
       start: "top 75%",
       end: "top 35%",
       scrub: 1,
@@ -88,7 +88,8 @@ export function animate(section, chapter) {
     y: 0,
     ease: "none",
     scrollTrigger: {
-      trigger: section.querySelectorAll(".tournage_histoire")[1],
+      trigger: section.querySelectorAll(".tournage_histoire"),
+        // Permet de faire commencer l'animation de celle-ci plus tard
       start: "top 65%",
       end: "top 15%",
       scrub: 1,

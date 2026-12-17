@@ -1,8 +1,10 @@
 html {
-    margin: 0;
+  margin: 0;
 }
 
-[v-cloak] { display: none; }
+[v-cloak] {
+  display: none;
+}
 
 .progression {
   position: fixed;
@@ -47,41 +49,47 @@ h2 {
 
 @media (max-width: 900px) {
 
+  /* Permet d'empêcher le scroll en horizontal qui est possible sinon à cause de la taille de certaines image */
   #recit {
     overflow-x: clip;
   }
 
+  /* Changer la navigation pour la mettre en bar */
 
   .chapitres-nav {
-    top:auto;
+    top: auto;
     bottom: 0;
-    width:100%;
+    width: 100%;
     padding: 5px 10px;
   }
-  
+
   .chapitres-nav ol {
     display: grid;
+    /* Faire deux colonnes pour les titres */
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    margin:0;
+    margin: 0;
     padding: 0 0 2px;
     overflow-x: auto;
-    list-style: none;
-   }
-
-    .chapitres-nav a {
-      display: block;
-    font-size :10px;
+    /* Enlève les chiffres avant les titres*/
+  }
+/* Texte de la navigation */
+  .chapitres-nav a {
+    display: block;
+    font-size: 10px;
     padding: 5px 8px;
     text-align: center;
   }
 
-    .chapitres-nav li {
+  .chapitres-nav li {
     flex: 0 0 auto;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+
+  *,
+  *::before,
+  *::after {
     animation: none !important;
     transition: none !important;
   }
