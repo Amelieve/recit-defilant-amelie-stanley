@@ -183,10 +183,6 @@ body {
         left: 65%;
     }
 
-    .texte_realisateur {
-        transform: translateY(-290px);
-    }
-
     .texte_realisateur p{
         font-size:20px;
     }
