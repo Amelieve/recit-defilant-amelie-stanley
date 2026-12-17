@@ -27,9 +27,11 @@ async function movieWatch() {
 
 // ... un import par chapitre
 
+
 import { createNavigation } from "./navigation.js";
 window.progress = createProgressBar();
 
+// importation des plugins gsap
 gsap.registerPlugin(ScrollTrigger);
 
 gsap.registerPlugin(ScrambleTextPlugin);
