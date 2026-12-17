@@ -59,7 +59,7 @@
     top: 25px;
     z-index: 2;
     display: block;
-    width: 100%;
+    width: 80%;
     height: auto;
     object-fit: contain;
 }
@@ -67,7 +67,7 @@
 
 .tournage_strip {
     display:block;
-    width:100%;
+    width:80%;
     height: auto;
     opacity: 0;
 }
@@ -144,4 +144,25 @@
     .detail_section--light {
         min-height: 90vh;
     }
+
+    .tournage_strip_camera {
+    display: none;
 }
+.tournage_strip {
+    display: none;
+}
+
+.tournage_layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+.tournage_copy p:last-child {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+
+}
+
