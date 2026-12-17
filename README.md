@@ -38,7 +38,7 @@
 
 | Élément | Chapitre | Fichier et ligne | Qui |
 |---|---|---|---|
-| La dataviz et l'appel à l'API | | | Amélie |
+| La dataviz et l'appel à l'API | 1 | ch-01.js ligne 4 | Amélie |
 | L'extension GSAP | chapitre 6 | ch-06.js ligne 104 | Stanley |
 | Le moment surprenant | | | |
 | Le navigateur de chapitres (Vue) | - | main.js ligne 80-99 | Stanley |
