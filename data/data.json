@@ -18,10 +18,12 @@
     "id": "simpsons",
     "title":"Treehouse of Horror II" ,
     "texte_01": "Obsession a été un succès monumental, mais d’où est venu l’idée?",
-    "image_tele_simpsons": "assets/image/tele-simpsons.webp",
-    "tele_noir": "assets/image/tele_noir.png",
-    "texte_description": "Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des Simpsons qu'il a trouvé son inspiration. Dans cet épisode, on voit Homer acheter une patte de singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de l'obsession en remplaçant la patte de singe par le One Wish Willow." ,
-    "tele": "assets/image/frame-tele.webp"
+    "image_tele_simpsons": "assets/image/ch_02/tele-simpsons.webp",
+    "tele_noir": "assets/image/ch_02/tele_noir.png",
+    "patte_simpsons": "assets/image/ch_02/simpsons_paw.webp",
+    "texte_description": "Curry Barker savait déjà qu'il voulait mettre de l'avant le thème de l'obsession dans un film d'horreur, mais c'est seulement après avoir regardé l'épisode « Treehouse of Horror II » des Simpsons qu'il a trouvé son inspiration." ,
+    "texte_description_02": "Dans cet épisode, on voit Homer acheter une patte de singe qui peut exaucer des vœux. Curry Barker a alors décidé de mélanger cette idée au thème de l'obsession en remplaçant la patte de singe par le One Wish Willow." ,
+    "tele": "assets/image/ch_02/frame-tele.webp"
   },
 
   {
@@ -66,23 +68,28 @@
   {
     "id": "Promotion",
     "title":"Promotion",
-    "ecriture_calme":"assets/image/ecriture_calme.png", 
-    "ecriture_inquiet":"assets/image/ecriture_inquiet.png", 
-    "ecriture_panique":"assets/image/ecriture_panique.png", 
-     "texte_description":"Pour promouvoir la sortie du film Obsession, l'équipe marketing a créé des panneaux publicitaires simples avec des messages de Nikki et son numéro de téléphone. Au fil des jours, les messages devenaient de plus en plus nombreux et ils avaient l'air d'avoir été aggressivement, montrant la frustration et la colère de Nikki. Les personnes pouvaient également envoyer un texto au numéro affiché et recevoir des messages et des notes vocales de Nikki. Au départ, les messages avaient l'air innocents, mais ils devenaient de plus en plus inquiétants en nous montrant son obsession qu'on voit dans le film."
+    "ecriture_calme":"assets/image/ch_05/ecriture_calme.png", 
+    "ecriture_inquiet":"assets/image/ch_05/ecriture_inquiet.png", 
+    "ecriture_panique":"assets/image/ch_05/ecriture_panique.png", 
+     "texte_description":"Pour promouvoir la sortie du film Obsession, l'équipe marketing a créé des panneaux publicitaires simples avec des messages de Nikki et son numéro de téléphone.",
+     "texte_description_02":"Au fil des jours, les messages devenaient de plus en plus nombreux et ils avaient l'air d'avoir été écris aggressivement, montrant la frustration et la colère de Nikki.",
+     "texte_description_03":"Les personnes pouvaient également envoyer un texto au numéro affiché et recevoir des messages et des notes vocales de Nikki. Au départ, les messages avaient l'air innocents, mais ils devenaient de plus en plus inquiétants en nous montrant son obsession qu'on voit dans le film.",
+     "nikki_sang":"assets/image/ch_05/nikki_sang.webp"
   },
 
   {
     "id": "Accueil",
     "title":"Accueil",
-    "ecran":"assets/image/ecran.png",
-    "nikki_corp":"assets/image/nikki_corps.png",
-    "nikki_tete":"assets/image/nikki_tete.png",
-    "texte_description":"  Malgré son budget limité, Obsession a connu un succès monumental dès sa sortie. Le film a été très bien accueilli par le public et les critiques. Il a même reçu la note de 93% sur Rotten Tomatoes.",
-    "cinema":"assets/image/cinema.png",
-    "foule_loin":"assets/image/foule_loin.png",
-    "foule_centre":"assets/image/foule_centre.png",
-    "foule_proche":"assets/image/foule_proche.png"
+    "ecran":"assets/image/ch_06/ecran.png",
+    "nikki_corp":"assets/image/ch_06/nikki_corps.png",
+    "nikki_tete":"assets/image/ch_06/nikki_tete.png",
+    "texte_description":"Malgré son budget limité, Obsession a connu un succès monumental dès sa sortie. Le film a été très bien accueilli par le public et les critiques.",
+    "cinema":"assets/image/ch_06/cinema.png",
+    "foule_loin":"assets/image/ch_06/foule_loin.png",
+    "foule_centre":"assets/image/ch_06/foule_centre.png",
+    "foule_proche":"assets/image/ch_06/foule_proche.png",
+    "texte_description_02":"Le film a été très bien accueilli par le public et les critiques. La note qu'il a reçu la note de",
+    "tomate":"assets/image/ch_06/rotten_tomatoes.png"
   }
 
 ]
