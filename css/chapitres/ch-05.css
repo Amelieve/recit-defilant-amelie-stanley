@@ -1,6 +1,5 @@
 #Promotion {
     background-color: #A61022;
-    padding: 10%;
 }
 
 .animation_bilboard {
@@ -19,8 +18,8 @@
 
 .description_promotion {
     position: absolute;
-    margin-left: 5%;
-    margin-bottom: 20%;
+    margin-left: 10%;
+    margin-bottom: 5%;
     align-self: center;
     padding: 10px;
     width: 25vw;
@@ -34,8 +33,7 @@
 }
 .description_promotion_02 {
     position: absolute;
-    margin-left: 60%;
-    margin-bottom: 15%;
+    margin-left: 55%;
     align-self: center;
     padding: 10px;
     width: 30vw;
@@ -47,10 +45,15 @@
     background-color: #000000AA;
     border-color: white;
 }
+
+.telephone {
+    display: flex;
+    width: 100vw;
+    height: 70vh;
+}
+
 .description_promotion_03 {
-    position: absolute;
-    margin-left: 25%;
-    margin-top: 30%;
+    margin-left: 10vw;
     align-self: center;
     padding: 10px;
     width: 35vw;
@@ -61,6 +64,18 @@
     border-style: solid;
     background-color: #000000AA;
     border-color: white;
+}
+
+.nikki_sang img {
+    margin-left: 5vw;
+}
+.nikki_sang img {
+    width: 40vw;
+    height: 50vh;
+    object-fit: cover;
+    border-style: solid;
+    border-color: white;
+    border-width: 5px;
 }
 
 @media (max-width: 900px) {

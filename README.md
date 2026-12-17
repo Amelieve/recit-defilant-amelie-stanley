@@ -21,6 +21,7 @@
 | `tele_simpsons.png` | 2 | [Fandom](https://simpsons.fandom.com/wiki/Couch_gag) | The Simpsons | Trouvé et publié par Simpsons Wiki | non |
 | `simpsons_paw.webp` | 2 | [Fandom](https://simpsons.fandom.com/wiki/Monkey%27s_Paw) | The Simpsons | Trouvé et publié par Simpsons Wiki | non |
 | `moodboard.webp` | 3 | [TheSetSeT](https://thesetset.com/articles/obsession-costume-designer-blair-james-interview) | Indéfinie | Trouvé et publié par The Set Set | Non |
+| `nikki_sang.webp` | 5 | [GQ](https://www.gq.com/story/obsession-next-movie) | Indéfinie | Trouvé et publié par GQ | Non |
 | `foule_centre` | 6 | [toppng](https://toppng.com/free-image/concert-crowd-clip-art-free-cliparts-cheering-crowd-silhouette-PNG-free-PNG-Images_205282) | John3 | libre de droits pour usage personnel | Retracé calque par calque |
 | `foule_proche` | 6 | [toppng](https://toppng.com/free-image/concert-crowd-clip-art-free-cliparts-cheering-crowd-silhouette-PNG-free-PNG-Images_205282) | John3 | libre de droits pour usage personnel | Retracé calque par calque |
 | `foule_loin` | 6 | [toppng](https://toppng.com/free-image/concert-crowd-clip-art-free-cliparts-cheering-crowd-silhouette-PNG-free-PNG-Images_205282) | John3 | libre de droits pour usage personnel | Retracé calque par calque |

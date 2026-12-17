@@ -69,8 +69,9 @@
     "ecriture_inquiet":"assets/image/ch_05/ecriture_inquiet.png", 
     "ecriture_panique":"assets/image/ch_05/ecriture_panique.png", 
      "texte_description":"Pour promouvoir la sortie du film Obsession, l'équipe marketing a créé des panneaux publicitaires simples avec des messages de Nikki et son numéro de téléphone.",
-     "texte_description_02":"Au fil des jours, les messages devenaient de plus en plus nombreux et ils avaient l'air d'avoir été écris aggressivement, montrant la frustration et la colère de Nikki. Les personnes pouvaient également envoyer un texto au numéro affiché et recevoir des messages et des notes vocales de Nikki.",
-     "texte_description_03":"Les personnes pouvaient également envoyer un texto au numéro affiché et recevoir des messages et des notes vocales de Nikki. Au départ, les messages avaient l'air innocents, mais ils devenaient de plus en plus inquiétants en nous montrant son obsession qu'on voit dans le film."
+     "texte_description_02":"Au fil des jours, les messages devenaient de plus en plus nombreux et ils avaient l'air d'avoir été écris aggressivement, montrant la frustration et la colère de Nikki.",
+     "texte_description_03":"Les personnes pouvaient également envoyer un texto au numéro affiché et recevoir des messages et des notes vocales de Nikki. Au départ, les messages avaient l'air innocents, mais ils devenaient de plus en plus inquiétants en nous montrant son obsession qu'on voit dans le film.",
+     "nikki_sang":"assets/image/ch_05/nikki_sang.webp"
   },
 
   {
@@ -84,8 +85,8 @@
     "foule_loin":"assets/image/ch_06/foule_loin.png",
     "foule_centre":"assets/image/ch_06/foule_centre.png",
     "foule_proche":"assets/image/ch_06/foule_proche.png",
-    "texte_description_02":"Le film a été très bien accueilli par le public et les critiques. Il a même reçu la note de 93% sur Rotten Tomatoes. Il a aussi reçu le prix du meilleur film d'horreur 2026 de la communauté IGN",
-    "tomate":"assets/image/ch_06/rotten_tomatoes.webp"
+    "texte_description_02":"Le film a été très bien accueilli par le public et les critiques. Il a même reçu la note de 93% sur Rotten Tomatoes.",
+    "tomate":"assets/image/ch_06/rotten_tomatoes.png"
   }
 
 ]
