@@ -75,3 +75,16 @@ Finir mes animation + version mobile
 5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Rien
 
+## Bilan final
+
+1. Mon plus grand défi dans ce projet, et comment je l'ai surmonté.
+Le JSON sur un grand projet est quand même compliqué à faire surtout que nos codes HTML sont tous un peu différents alors cela a pris beaucoup de temps mais en lisant les notes de cours et mon projet portfolio, j'ai réussi à faire le code nécessaire. 
+   
+2. Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code), et pourquoi.
+Ma fierté est le chapitre 1 en entier, j'aime vraiment les multiples animations et leur cohérence. Je crois que c'est le chapitre où j'ai eu le plus d'inspiration pour sa réalisation donc lui que je suis le plus fière. 
+ 
+3. Notre collaboration : une chose qui a bien marché en équipe, et une chose que je ferais autrement.
+L'aspect clé a été la communication s'il y avait un problème, nous n'avions pas peur de le dire à l'autre ou de demander de l'aide. Cependant, comme je l'ai mentionné plus tôt, je crois qu'il aurait été important qu'on se mettre d'accord pour un format d'HTML qu'on aurait pu utiliser tout au long du projet.
+   
+4. Ce que j'ai appris dans ce projet et que je vais réutiliser.
+J'ai appris à comment utiliser différentes formes d'animation comme le "fromTo" ce qui est selon moi très intéressant à connaitre pour faire des site web vivant.
