@@ -48,10 +48,11 @@ intro.fromTo(".intro_simpsons", {
     y: 600,
     opacity: 0,
 }, {
-    y: 0,
+    y: 350,
     opacity: 1,
     duration: 0.2,
 });
+
 const tele = gsap.timeline({
 scrollTrigger: { 
     trigger: ".animation_simpsons",
@@ -61,6 +62,15 @@ scrollTrigger: {
     scrub: 1,
   },
 });
+
+tele.fromTo(".ecran_noir", {
+    opacity: 1,
+}, {
+    opacity: 0.4,
+    duration: 1,
+    ease: "linear",
+});
+
 tele.fromTo(".description_simpsons", {
     rotation: -15,
     translateY: -15,
@@ -69,13 +79,6 @@ tele.fromTo(".description_simpsons", {
     rotation: 0,
     translateY: 0,
     opacity: 1,
-});
-tele.fromTo(".ecran_noir", {
-    opacity: 1,
-}, {
-    opacity: 0.4,
-    duration: 1,
-    ease: "linear",
 });
 
 tele.fromTo(".description_simpsons_02", {

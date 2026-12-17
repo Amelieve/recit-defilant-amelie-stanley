@@ -36,11 +36,7 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
-const telephone = gsap.timeline({
-    scrollTrigger: {
-        trigger: "",
-    }
-})
+
 const bilboard = gsap.timeline({
 scrollTrigger: {
         trigger: ".animation_bilboard",
@@ -85,5 +81,6 @@ bilboard.fromTo(".ecriture_panique", {
     opacity: 1,
     ease: "none",
 });
+
 }
 
