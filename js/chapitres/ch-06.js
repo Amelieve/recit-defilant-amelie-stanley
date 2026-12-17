@@ -76,7 +76,7 @@ gsap.fromTo(".tomate", {
     scale: 1,
     rotation: -2,
 }, {
-    scale: 1.3,
+    scale: 1.1,
     rotation: 2,
     duration: 1,
     repeat: -1,
