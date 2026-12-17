@@ -39,10 +39,10 @@
 | Élément | Chapitre | Fichier et ligne | Qui |
 |---|---|---|---|
 | La dataviz et l'appel à l'API | 1 | ch-01.js ligne 4 | Amélie |
-| L'extension GSAP | chapitre 6 | ch-06.js ligne 104 | Stanley |
-| Le moment surprenant | | | |
+| L'extension GSAP | 6 | ch-06.js ligne 104 | Stanley |
+| Le moment surprenant | 1 | ch-01.js ligne 4 | Stanley |
 | Le navigateur de chapitres (Vue) | - | main.js ligne 80-99 | Stanley |
 | La barre de progression (Vue) | - | main.js | Amélie |
-| Le panneau de l'équipe (Vue, équipe de 3) | | | |
-| Le média animable de chacun | |  | |
-| Le mouvement réduit | | | Amélie |
+| Le panneau de l'équipe (Vue, équipe de 3) | - | - | - |
+| Le média animable de chacun | 1 et 6 | ch-01.js ch-06.js| Amélie Stanley |
+| Le mouvement réduit | - | main.js | Amélie |
